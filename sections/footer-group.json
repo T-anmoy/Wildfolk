@@ -98,6 +98,8 @@
         "link_list_XGhWp3"
       ],
       "settings": {
+        "wf_footer_logo_width": 320,
+        "wf_footer_logo_mobile_width": 240,
         "color_scheme": "scheme-5",
         "newsletter_enable": false,
         "newsletter_heading": "",
@@ -106,7 +108,7 @@
         "enable_country_selector": true,
         "enable_language_selector": true,
         "payment_enable": true,
-        "show_policy": false,
+        "show_policy": true,
         "margin_top": 0,
         "padding_top": 0,
         "padding_bottom": 36
