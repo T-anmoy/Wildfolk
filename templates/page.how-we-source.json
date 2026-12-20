@@ -175,6 +175,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "image": "shopify://shop_images/our_story_people_and_process.webp",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
