@@ -142,7 +142,17 @@
                       class="predictive-search__item predictive-search__item--link-with-thumbnail link link--text"
                       tabindex="-1"
                     >
-                      {%- if product.featured_media != blank -%}
+                      {%- capture wfx_tone -%}{%- render 'wfx-jar-tone', product: product -%}{%- endcapture -%}
+                      {%- if settings.wfx_jar_images and wfx_tone != blank -%}
+                        <img
+                          class="predictive-search__image"
+                          src="{{ 'wfx-jar-' | append: wfx_tone | append: '.webp' | asset_url }}"
+                          alt=""
+                          width="50"
+                          height="62"
+                          loading="lazy"
+                        >
+                      {%- elsif product.featured_media != blank -%}
                         <img
                           class="predictive-search__image"
                           src="{{ product.featured_media | image_url: width: 150 }}"

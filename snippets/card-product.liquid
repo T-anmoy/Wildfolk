@@ -62,6 +62,17 @@
           {%- if card_product.featured_media -%}
             <div class="card__media{% if image_shape and image_shape != 'default' %} shape--{{ image_shape }} color-{{ settings.card_color_scheme }} gradient{% endif %}">
               <div class="media media--transparent media--hover-effect">
+                {%- capture wfx_tone -%}{%- render 'wfx-jar-tone', product: card_product -%}{%- endcapture -%}
+                {%- if settings.wfx_jar_images and wfx_tone != blank -%}
+                  <img
+                    class="wfx-cardjar wfx-cardjar--{{ wfx_tone }} motion-reduce"
+                    src="{{ 'wfx-jar-' | append: wfx_tone | append: '.webp' | asset_url }}"
+                    alt="{{ card_product.title | escape }}"
+                    loading="lazy"
+                    width="900"
+                    height="1116"
+                  >
+                {%- else -%}
                 {% comment %}theme-check-disable ImgLazyLoading{% endcomment %}
                 <img
                   srcset="
@@ -104,6 +115,7 @@
                     width="{{ card_product.media[1].width }}"
                     height="{{ card_product.media[1].height }}"
                   >
+                {%- endif -%}
                 {%- endif -%}
               </div>
             </div>

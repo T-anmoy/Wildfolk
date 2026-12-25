@@ -189,7 +189,7 @@
           s.style.setProperty('--wf-step', `${step}ms`);
           if (ch === ' ') {
             word = null;
-            letters.append(' ');
+            letters.appendChild(s);
             return;
           }
           if (!word) {

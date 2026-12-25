@@ -451,3 +451,7 @@ wfx-jar .wfx-still--deep { opacity: 0; transition: opacity 0.8s; } .is-deep .wfx
   .wfx-js :is([data-in], [data-words] .w > span, [data-frame], [data-frame] img) { transform: none !important; opacity: 1 !important; clip-path: none !important; transition: none !important; }
   .wfx-btn::before { transition: none; }
 }
+
+/* honey in Craft product cards (search results, related products) */
+.card__media .media .wfx-cardjar { object-fit: contain; padding: 8% 10%; background: #f7d58c; }
+.card__media .media .wfx-cardjar--dark { background: #b9763c; }

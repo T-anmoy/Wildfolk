@@ -19,3 +19,10 @@ Upload them to the products, then turn off *Theme settings > Wildfolk brand > Us
 
 ## Content rules
 Say "women's groups". Never invent claims, reviews or certifications.
+
+## Where the honey jar replaces the product photo
+
+While Theme settings → Wildfolk brand → "Use the 3D jar for honey" is on, honey products show the jar in:
+collection cards, search results, live search, related products, cart, cart drawer, cart notice,
+and the link preview on WhatsApp, Facebook and X (`assets/wfx-share-light.jpg`, `wfx-share-dark.jpg`).
+Google's product data still uses the photo uploaded in Shopify admin, so that photo must be a real jar.
