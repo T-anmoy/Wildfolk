@@ -179,13 +179,25 @@
         const letters = document.createElement('span');
         letters.setAttribute('aria-hidden', 'true');
         const step = Math.min(24, 520 / Math.max(text.length, 1)); // whole word pressed in ≤ ~600ms
+        // Letters of one word share a no-wrap box, so a line can only break at a space.
+        let word = null;
         [...text].forEach((ch, n) => {
           const s = document.createElement('span');
           s.className = 'wf-offer-band__letter';
           s.textContent = ch;
           s.style.setProperty('--wf-i', String(n));
           s.style.setProperty('--wf-step', `${step}ms`);
-          letters.appendChild(s);
+          if (ch === ' ') {
+            word = null;
+            letters.append(' ');
+            return;
+          }
+          if (!word) {
+            word = document.createElement('span');
+            word.style.cssText = 'display:inline-block;white-space:nowrap';
+            letters.appendChild(word);
+          }
+          word.appendChild(s);
         });
         target.append(sr, letters);
       }

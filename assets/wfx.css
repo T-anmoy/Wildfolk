@@ -92,7 +92,7 @@ body .wfx :is(h1, h2, h3, h4) { color: inherit; }
 /* ------------------------------------------------------------------ header */
 .wfx-type .section-header { margin-bottom: 0 !important; }
 .wfx-type .header-wrapper { background: var(--wfx-salt); border: 0; transition: background 0.35s, color 0.35s; }
-.wfx-type .header { height: var(--wfx-head); padding: 0 var(--wfx-gut) !important; max-width: none; column-gap: 2rem; align-items: center; }
+.wfx-type .header { height: var(--wfx-head); padding: 0 var(--wfx-gut) !important; max-width: none !important; column-gap: 2rem; align-items: center; }
 .wfx-type .header__heading, .wfx-type .header__heading-link { margin: 0; padding: 0; }
 .wfx-type .header__heading-logo { width: 13.2rem; height: auto; transition: filter 0.35s; }
 .wfx-type .header__menu-item, .wfx-type .header__menu-item:hover { font-size: 1.7rem; font-weight: 560; color: var(--wfx-ink); text-decoration: none; padding: 1rem 1.4rem; }
@@ -116,7 +116,7 @@ body .wfx :is(h1, h2, h3, h4) { color: inherit; }
 body:has(main > .shopify-section:first-child [data-over]) main > .shopify-section:first-child { margin-top: calc(var(--wfx-head) * -1); }
 body:has(main > .shopify-section:first-child [data-over]) .section-header:not(.shopify-section-header-sticky) .header-wrapper { background: transparent; }
 body:has(main > .shopify-section:first-child [data-over]) .section-header:not(.shopify-section-header-sticky) :is(.header__heading-logo) { filter: brightness(0) invert(1); }
-body:has(main > .shopify-section:first-child [data-over]) .section-header:not(.shopify-section-header-sticky) :is(.header__menu-item, .header__icon, .header__icon--cart .icon, .header__icon--menu) { color: var(--wfx-paper); }
+body:has(main > .shopify-section:first-child [data-over]) .section-header:not(.shopify-section-header-sticky) :is(.header__menu-item, .header__menu-item span, .header__active-menu-item, .header__icon, .header__icon--cart .icon, .header__icon--menu) { color: var(--wfx-paper); }
 .section-header { z-index: 6; }
 .wfx-type .menu-drawer { background: var(--wfx-honey); border: 0; }
 .wfx-type .menu-drawer__menu-item { font-family: var(--font-heading-family); font-size: 3.8rem; line-height: 1.05; padding-block: 1.2rem; color: var(--wfx-ink); }
@@ -134,7 +134,7 @@ body:has(main > .shopify-section:first-child [data-over]) .section-header:not(.s
 
 @media (max-width: 749px) {
   .wfx-type .wf-offer-band :is(a, p, span) { font-size: 1.4rem; }
-  .wfx-type .wf-offer-band :is([data-prev], [data-next], .wf-offer-band__prev, .wf-offer-band__next) { display: none; }
+  .wfx-type .wf-offer-band :is([data-wf-prev], [data-wf-next]) { display: none; }
 }
 
 /* Craft hides empty divs; these are drawn by CSS on purpose */
@@ -426,6 +426,16 @@ wfx-jar .wfx-still--deep { opacity: 0; transition: opacity 0.8s; } .is-deep .wfx
 .wfx-type .card__heading { font-size: 2.2rem; }
 .wfx-type .template-404 .title { font-size: var(--wfx-d2); }
 .wfx-type .contact { max-width: 88rem; margin-inline: auto; }
+
+.wfx-type :is(.shopify-payment-button__button, .shopify-payment-button__button--unbranded, .shopify-payment-button__button [role="button"]) { border-radius: 10rem !important; overflow: hidden; }
+.wfx-type .shopify-payment-button__button--unbranded { background: var(--wfx-ink) !important; color: var(--wfx-paper) !important; }
+.wfx-type :is(.cart__checkout-button, .button, .cart-items__header, .title-wrapper-with-link) a, .wfx-type :is(.cart__checkout-button, .wf-cart-delivery *, .wf-cart-extras *, .title-wrapper-with-link .underlined-link, .totals__total, .totals h2) { text-transform: none !important; letter-spacing: 0 !important; }
+.wfx-type .cart__checkout-button { font-size: 1.8rem !important; }
+.wfx-type .title-wrapper-with-link .underlined-link { font-size: 1.6rem; }
+.wfx-type cart-items .title-wrapper-with-link { margin-top: clamp(4rem, 6vw, 8rem); }
+.wfx-type :is(.totals__total, .totals h2) { font-size: 2.2rem !important; }
+
+.wfx-type :is(.wf-cart-delivery__title, .wf-cart-delivery__text, .wf-cart-extras *, .tax-note, cart-items .quantity-popover__info, cart-remove-button .button) { font-size: 1.5rem !important; }
 
 /* small print stays readable: sentence case, 14px and up */
 .wfx-type :is(.caption-with-letter-spacing, .cart-items thead th, .cart-items th, .wf-cart-drawer__weight, .product-option, .tax-note, .wf-eyebrow, .totals h2, .totals__total) { text-transform: none; letter-spacing: 0; font-size: 1.5rem; }

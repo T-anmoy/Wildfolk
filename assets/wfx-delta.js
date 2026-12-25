@@ -93,8 +93,8 @@ void main(){
   col*=1.-.35*(1.-water)*0.;
  }
  // light the banks with the honey at night
- if(night>.01){float gl=textureLod(uMap,uv,5.).r*step(.0,uFill);
-  float reach=smoothstep(0.,.1,uFill*1.06-textureLod(uMap,uv,4.).g);
+ if(night>.01&&uv.y>uHor){float gl=textureLod(uMap,uv,5.).r*step(.0,uFill);
+  float reach=smoothstep(uHor,uHor+.12,uv.y)*smoothstep(0.,.1,uFill*1.06-textureLod(uMap,uv,4.).g);
   col+=vec3(.62,.29,.05)*gl*(1.-water)*night*reach*(.10+1.5*dot(img,vec3(.33)));}
  // vignette for the headline
  col*=1.-.26*smoothstep(.45,1.15,length((fc-vec2(.5,.45))*vec2(.9,1.15)));
