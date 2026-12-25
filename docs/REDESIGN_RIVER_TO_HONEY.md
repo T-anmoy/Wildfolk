@@ -26,3 +26,13 @@ While Theme settings → Wildfolk brand → "Use the 3D jar for honey" is on, ho
 collection cards, search results, live search, related products, cart, cart drawer, cart notice,
 and the link preview on WhatsApp, Facebook and X (`assets/wfx-share-light.jpg`, `wfx-share-dark.jpg`).
 Google's product data still uses the photo uploaded in Shopify admin, so that photo must be a real jar.
+
+## Password page ("Modhu")
+
+Shown while the store password is on. Files: `sections/wfx-password.liquid` (text, all editable in the theme editor),
+`assets/wfx-password.css`, `assets/wfx-bees.js`, pictures `wfx-bees.webp`, `wfx-bees-s.webp` (phones), `wfx-leaves.webp`.
+
+- The word is painted in honey live, from the real letters, so any Bengali word whose letters are in the bundled font works.
+- The bees are 3D renders of *Apis dorsata* (giant honey bee): 12 directions by 7 poses, lit from the same sun as the page.
+- One bee lands under the password field for each character. The script reads only how many characters there are, never the password.
+- Visitors who ask for reduced motion see the bees settled and still. Without JavaScript the word is plain honey-coloured text.
