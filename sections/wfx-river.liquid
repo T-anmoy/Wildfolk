@@ -1,0 +1,57 @@
+<section class="wfx wfx-river" data-over>
+  <div class="wfx-river__stage">
+    <wfx-delta
+      data-w="{{ 'wfx-delta-w.webp' | asset_url }}" data-wmap="{{ 'wfx-delta-w-map.webp' | asset_url }}" data-wflow="{{ 'wfx-delta-w-flow.webp' | asset_url }}"
+      data-t="{{ 'wfx-delta-t.webp' | asset_url }}" data-tmap="{{ 'wfx-delta-t-map.webp' | asset_url }}" data-tflow="{{ 'wfx-delta-t-flow.webp' | asset_url }}"
+    >
+      <picture>
+        <source media="(max-aspect-ratio: 1/1)" srcset="{{ 'wfx-delta-t.webp' | asset_url }}">
+        <img src="{{ 'wfx-delta-w.webp' | asset_url }}" alt="{{ section.settings.alt | escape }}" width="2400" height="1028" fetchpriority="high">
+      </picture>
+      <canvas aria-hidden="true"></canvas>
+    </wfx-delta>
+    <div class="wfx-river__flood"></div>
+    <div class="wfx-river__shade"></div>
+    <div class="wfx-river__title">
+      <h2 class="wfx-d1">{{ section.settings.heading | escape }}</h2>
+      <div class="wfx-river__row">
+        {%- if section.settings.button != blank -%}<a class="wfx-btn" href="{{ section.settings.link | default: '#harvests' }}">{{ section.settings.button | escape }}</a>{%- endif -%}
+        {%- if section.settings.text != blank -%}<div class="wfx-lead">{{ section.settings.text }}</div>{%- endif -%}
+      </div>
+    </div>
+    {%- if section.settings.show_sun -%}
+      <div class="wfx-now" data-now>
+        <div class="wfx-now__top"><span class="wfx-now__time" data-time></span><button type="button" hidden>Back to now</button></div>
+        <span class="wfx-now__label" data-label></span>
+        <input type="range" min="0" max="1439" step="1" value="540" aria-label="Move the sun over the Sundarbans">
+      </div>
+    {%- endif -%}
+    {%- if section.settings.line != blank -%}
+      <div class="wfx-river__line">
+        <span class="wfx-bn" lang="bn" aria-hidden="true">মধু</span>
+        <p class="wfx-d2">{{ section.settings.line | escape }}</p>
+      </div>
+    {%- endif -%}
+  </div>
+</section>
+<script src="{{ 'wfx-gl.js' | asset_url }}" defer="defer"></script>
+<script src="{{ 'wfx-delta.js' | asset_url }}" defer="defer"></script>
+
+{% schema %}
+{
+  "name": "River to honey",
+  "tag": "section",
+  "limit": 1,
+  "settings": [
+    { "type": "paragraph", "content": "The aerial photo and its river map are part of the theme, so the honey follows the real river. Only the words are edited here." },
+    { "type": "text", "id": "heading", "label": "Headline", "default": "Where the tide turns to honey" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "text", "id": "button", "label": "Button label", "default": "Choose your harvest" },
+    { "type": "url", "id": "link", "label": "Button link", "info": "Leave empty to glide to the jars on this page." },
+    { "type": "text", "id": "line", "label": "Line shown inside the honey", "default": "Every jar begins somewhere worth naming." },
+    { "type": "checkbox", "id": "show_sun", "label": "Show the live Sundarbans light", "default": true },
+    { "type": "text", "id": "alt", "label": "Photo description (accessibility)", "default": "A tidal river winding through mangrove forest in the Sundarbans" }
+  ],
+  "presets": [{ "name": "River to honey" }]
+}
+{% endschema %}

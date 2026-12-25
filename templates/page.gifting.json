@@ -1,283 +1,112 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
-    "main": {
-      "type": "main-page",
-      "disabled": true,
-      "settings": {
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
-    "wf_hero_3zw9z8": {
-      "type": "wf-hero",
-      "name": "Wildfolk hero",
-      "settings": {
-        "priority_load": true,
-        "eyebrow": "WILDFOLK GIFTING",
-        "heading": "Give something with a place behind it.",
-        "text": "<p>Wildfolk offers bulk and corporate gifting built around our two mangrove honey harvests from the Sundarbans.</p><p>For teams, celebrations and thoughtful gestures — start with the harvest that fits the moment, and talk to us about your requirement.</p><p></p>",
-        "button_label": "START A GIFTING ENQUIRY",
-        "button_link": "shopify://pages/contact",
-        "button_label_secondary": "",
-        "button_link_secondary": "",
-        "color_scheme": ""
-      }
-    },
-    "multicolumn_PPHQnw": {
-      "type": "multicolumn",
-      "blocks": {
-        "column_BcxH9G": {
-          "type": "column",
-          "settings": {
-            "title": "<strong>CORPORATE & TEAMS</strong>",
-            "text": "<p>For employee gifting, client gestures and company occasions.</p><h3></h3>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_cYRMBg": {
-          "type": "column",
-          "settings": {
-            "title": "<strong>FESTIVE GIFTING</strong>",
-            "text": "<p>For festive moments when you want to give something rooted in origin rather than another generic box.</p><h3></h3>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_CUcDt9": {
-          "type": "column",
-          "settings": {
-            "title": "<strong>BULK REQUIREMENTS</strong>",
-            "text": "<p>For events, communities and larger gifting requirements built around Wildfolk honey.</p><p></p>",
-            "link_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "column_BcxH9G",
-        "column_cYRMBg",
-        "column_CUcDt9"
-      ],
-      "name": "t:sections.multicolumn.presets.name",
-      "settings": {
-        "title": "<strong>Thoughtful gifting for different occasions.</strong>",
-        "heading_size": "h1",
-        "image_width": "full",
-        "image_ratio": "adapt",
-        "button_label": "",
-        "button_link": "",
-        "columns_desktop": 3,
-        "column_alignment": "center",
-        "background_style": "primary",
-        "color_scheme": "",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
-    "featured_collection_d4eUgm": {
-      "type": "featured-collection",
-      "name": "t:sections.featured-collection.presets.name",
-      "settings": {
-        "collection": "honey",
-        "products_to_show": 2,
-        "title": "<strong>Choose the harvest.</strong>",
-        "heading_size": "h1",
-        "description": "<p>Two expressions of the Sundarbans, each with its own character.</p><p></p>",
-        "show_description": false,
-        "description_style": "body",
-        "columns_desktop": 2,
-        "enable_desktop_slider": false,
-        "full_width": false,
-        "show_view_all": true,
-        "view_all_style": "solid",
-        "color_scheme": "scheme-2",
-        "image_ratio": "adapt",
-        "image_shape": "default",
-        "show_secondary_image": false,
-        "show_vendor": false,
-        "show_rating": false,
-        "quick_add": "none",
-        "columns_mobile": "1",
-        "swipe_on_mobile": true,
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
-    "image_with_text_feHMD3": {
-      "type": "image-with-text",
-      "blocks": {
-        "caption_tXkXbn": {
-          "type": "caption",
-          "settings": {
-            "caption": "WHY WILDFOLK",
-            "text_style": "subtitle",
-            "text_size": "small"
-          }
-        },
-        "heading_4FdFbT": {
-          "type": "heading",
-          "settings": {
-            "heading": "<strong>A gift should have more than a label.</strong>",
-            "heading_size": "h1"
-          }
-        },
-        "text_mmJzak": {
-          "type": "text",
-          "settings": {
-            "text": "<p>The best gifts carry something worth sharing — a place, a story and a reason for choosing them.</p><p>Wildfolk’s two mangrove honeys begin in the Sundarbans: Tended Harvest from managed hives along the forest edge, and Wildcrafted from traditional wild-comb honey gathering within the mangrove landscape.</p><p>Each jar is packed by rural women’s groups in West Bengal.</p><p>Two harvests. One remarkable landscape behind both.</p>",
-            "text_style": "body"
-          }
-        }
-      },
-      "block_order": [
-        "caption_tXkXbn",
-        "heading_4FdFbT",
-        "text_mmJzak"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
+    "hero": {
+      "type": "wfx-page-hero",
       "settings": {
         "image": "shopify://shop_images/why_wildfolk_exist.webp",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "zoom-in",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "top",
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "heading": "Give something with a place behind it.",
+        "text": "<p>Bulk and corporate gifting built around our two mangrove honey harvests from the Sundarbans.</p>",
+        "button": "Start a gifting enquiry",
+        "link": "/pages/contact"
       }
     },
-    "multicolumn_MMxFHF": {
-      "type": "multicolumn",
+    "occasions": {
+      "type": "wfx-notes",
       "blocks": {
-        "column_fPVQ3F": {
-          "type": "column",
+        "note_1": {
+          "type": "note",
           "settings": {
-            "title": "<strong>TELL US THE OCCASION</strong>",
-            "text": "<p>Share the occasion, approximate quantity and when you need the order.</p><h3></h3>",
-            "link_label": "",
-            "link": ""
+            "title": "Corporate and teams",
+            "text": "<p>For employee gifting, client gestures and company occasions.</p>"
           }
         },
-        "column_NrBTMy": {
-          "type": "column",
+        "note_2": {
+          "type": "note",
           "settings": {
-            "title": "<strong>CHOOSE YOUR HARVEST</strong>",
-            "text": "<p>Tell us whether you’re considering Tended Harvest, Wildcrafted or a combination of the two.</p><h3></h3>",
-            "link_label": "",
-            "link": ""
+            "title": "Festive gifting",
+            "text": "<p>For festive moments when you want to give something rooted in origin rather than another generic box.</p>"
           }
         },
-        "column_WnaxPW": {
-          "type": "column",
+        "note_3": {
+          "type": "note",
           "settings": {
-            "title": "<strong>PLAN THE ORDER</strong>",
-            "text": "<p>We’ll discuss the available options and next steps for your gifting requirement.</p><p></p>",
-            "link_label": "",
-            "link": ""
+            "title": "Bulk requirements",
+            "text": "<p>For events, communities and larger gifting requirements built around Wildfolk honey.</p>"
           }
         }
       },
       "block_order": [
-        "column_fPVQ3F",
-        "column_NrBTMy",
-        "column_WnaxPW"
+        "note_1",
+        "note_2",
+        "note_3"
       ],
-      "name": "t:sections.multicolumn.presets.name",
       "settings": {
-        "title": "<strong>Start with what you need.</strong>",
-        "heading_size": "h1",
-        "image_width": "full",
-        "image_ratio": "adapt",
-        "button_label": "",
-        "button_link": "",
-        "columns_desktop": 3,
-        "column_alignment": "left",
-        "background_style": "primary",
-        "color_scheme": "scheme-2",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
+        "heading": "Thoughtful gifting for different occasions.",
+        "tone": "salt"
       }
     },
-    "wf_final_cta_xeqXb4": {
-      "type": "wf-final-cta",
-      "name": "Wildfolk final CTA",
+    "shelf": {
+      "type": "wfx-shelf",
       "settings": {
-        "eyebrow": "GIFTING ENQUIRIES",
+        "collection": "honey",
+        "heading": "Choose the harvest",
+        "columns": 2,
+        "skip_current": false,
+        "tone": "silt"
+      }
+    },
+    "start": {
+      "type": "wfx-notes",
+      "blocks": {
+        "note_1": {
+          "type": "note",
+          "settings": {
+            "title": "Tell us the occasion",
+            "text": "<p>Share the occasion, approximate quantity and when you need the order.</p>"
+          }
+        },
+        "note_2": {
+          "type": "note",
+          "settings": {
+            "title": "Choose your harvest",
+            "text": "<p>Tell us whether you’re considering Tended Harvest, Wildcrafted or a combination of the two.</p>"
+          }
+        },
+        "note_3": {
+          "type": "note",
+          "settings": {
+            "title": "Plan the order",
+            "text": "<p>We’ll discuss the available options and next steps for your gifting requirement.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "note_1",
+        "note_2",
+        "note_3"
+      ],
+      "settings": {
+        "heading": "Start with what you need.",
+        "tone": "honey"
+      }
+    },
+    "close": {
+      "type": "wfx-close",
+      "settings": {
         "heading": "Tell us what you have in mind.",
-        "text": "<p>Share your occasion, approximate quantity and timeline. We’ll help you take it from there.</p><p></p>",
-        "button_label": "START A GIFTING ENQUIRY",
-        "button_link": "shopify://pages/contact",
-        "color_scheme": "scheme-4"
-      }
-    },
-    "rich_text_QbfUrY": {
-      "type": "rich-text",
-      "blocks": {
-        "caption_V4XAtG": {
-          "type": "caption",
-          "settings": {
-            "caption": "NAMED-ORIGIN, ALWAYS",
-            "text_style": "caption-with-letter-spacing",
-            "text_size": "medium"
-          }
-        },
-        "heading_qwHWLi": {
-          "type": "heading",
-          "settings": {
-            "heading": "<strong>A gift with somewhere to point back to.</strong>",
-            "heading_size": "h1"
-          }
-        },
-        "text_j4VHxn": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Every Wildfolk harvest begins with a place, a season and the people who bring it forward.</p><p></p>"
-          }
-        }
-      },
-      "block_order": [
-        "caption_V4XAtG",
-        "heading_qwHWLi",
-        "text_j4VHxn"
-      ],
-      "name": "t:sections.rich-text.presets.name",
-      "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
-        "color_scheme": "scheme-1",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 52
+        "text": "<p>Share your occasion, approximate quantity and timeline. We’ll help you take it from there.</p>",
+        "button": "Start a gifting enquiry",
+        "link": "/pages/contact",
+        "jars": true,
+        "tone": "deep"
       }
     }
   },
   "order": [
-    "main",
-    "wf_hero_3zw9z8",
-    "multicolumn_PPHQnw",
-    "featured_collection_d4eUgm",
-    "image_with_text_feHMD3",
-    "multicolumn_MMxFHF",
-    "wf_final_cta_xeqXb4",
-    "rich_text_QbfUrY"
+    "hero",
+    "occasions",
+    "shelf",
+    "start",
+    "close"
   ]
 }

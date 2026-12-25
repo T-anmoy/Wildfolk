@@ -10,7 +10,7 @@
 {
   "current": {
     "logo": "shopify://shop_images/WILDFOLKBLACKLOGO.svg",
-    "logo_width": 110,
+    "logo_width": 170,
     "favicon": "shopify://shop_images/WILDFOLKBLACKLOGO.svg",
     "type_header_font": "fraunces_n4",
     "heading_scale": 110,
@@ -21,10 +21,10 @@
     "spacing_grid_horizontal": 20,
     "spacing_grid_vertical": 20,
     "animations_reveal_on_scroll": true,
-    "animations_hover_elements": "3d-lift",
-    "buttons_border_thickness": 1,
+    "animations_hover_elements": "none",
+    "buttons_border_thickness": 0,
     "buttons_border_opacity": 100,
-    "buttons_radius": 2,
+    "buttons_radius": 40,
     "buttons_shadow_opacity": 0,
     "buttons_shadow_horizontal_offset": 0,
     "buttons_shadow_vertical_offset": 4,
@@ -38,7 +38,7 @@
     "variant_pills_shadow_blur": 5,
     "inputs_border_thickness": 1,
     "inputs_border_opacity": 55,
-    "inputs_radius": 2,
+    "inputs_radius": 6,
     "inputs_shadow_opacity": 0,
     "inputs_shadow_horizontal_offset": 0,
     "inputs_shadow_vertical_offset": 4,
@@ -47,7 +47,7 @@
     "card_image_padding": 0,
     "card_text_alignment": "left",
     "card_color_scheme": "scheme-2",
-    "card_border_thickness": 1,
+    "card_border_thickness": 0,
     "card_border_opacity": 10,
     "card_corner_radius": 0,
     "card_shadow_opacity": 0,
@@ -148,71 +148,74 @@
     "color_schemes": {
       "scheme-1": {
         "settings": {
-          "background": "#F6F2E9",
+          "background": "#E9EDE4",
           "background_gradient": "",
-          "text": "#20251E",
-          "button": "#17352B",
-          "button_label": "#FFFCF5",
-          "secondary_button_label": "#17352B",
-          "shadow": "#20251E"
+          "text": "#12241E",
+          "button": "#12241E",
+          "button_label": "#F6F7F0",
+          "secondary_button_label": "#12241E",
+          "shadow": "#081411"
         }
       },
       "scheme-2": {
         "settings": {
-          "background": "#FFFCF5",
+          "background": "#F6F7F0",
           "background_gradient": "",
-          "text": "#20251E",
-          "button": "#17352B",
-          "button_label": "#FFFCF5",
-          "secondary_button_label": "#17352B",
-          "shadow": "#20251E"
+          "text": "#12241E",
+          "button": "#12241E",
+          "button_label": "#F6F7F0",
+          "secondary_button_label": "#12241E",
+          "shadow": "#081411"
         }
       },
       "scheme-3": {
         "settings": {
-          "background": "#17352B",
+          "background": "#0F211C",
           "background_gradient": "",
-          "text": "#F6F2E9",
-          "button": "#F6F2E9",
-          "button_label": "#17352B",
-          "secondary_button_label": "#F6F2E9",
-          "shadow": "#0C1A14"
+          "text": "#E9EDE4",
+          "button": "#EE9B14",
+          "button_label": "#12241E",
+          "secondary_button_label": "#E9EDE4",
+          "shadow": "#081411"
         }
       },
       "scheme-4": {
         "settings": {
-          "background": "#ECE2D1",
+          "background": "#EE9B14",
           "background_gradient": "",
-          "text": "#20251E",
-          "button": "#A35431",
-          "button_label": "#FFFCF5",
-          "secondary_button_label": "#8E472F",
-          "shadow": "#38291E"
+          "text": "#12241E",
+          "button": "#12241E",
+          "button_label": "#F6F7F0",
+          "secondary_button_label": "#12241E",
+          "shadow": "#081411"
         }
       },
       "scheme-5": {
         "settings": {
-          "background": "#191713",
+          "background": "#081411",
           "background_gradient": "",
-          "text": "#F5F0E6",
-          "button": "#F5F0E6",
-          "button_label": "#191713",
-          "secondary_button_label": "#F5F0E6",
-          "shadow": "#0D0C0A"
+          "text": "#E9EDE4",
+          "button": "#EE9B14",
+          "button_label": "#12241E",
+          "secondary_button_label": "#E9EDE4",
+          "shadow": "#081411"
         }
       },
       "scheme-6": {
         "settings": {
-          "background": "#E5E8DB",
+          "background": "#D3DBCD",
           "background_gradient": "",
-          "text": "#17352B",
-          "button": "#17352B",
-          "button_label": "#FFFCF5",
-          "secondary_button_label": "#17352B",
-          "shadow": "#20251E"
+          "text": "#12241E",
+          "button": "#12241E",
+          "button_label": "#F6F7F0",
+          "secondary_button_label": "#12241E",
+          "shadow": "#081411"
         }
       }
-    }
+    },
+    "wfx_type": true,
+    "wfx_jar_images": true,
+    "wf_fssai_licence": "22826152000266"
   },
   "presets": {
     "Craft": {

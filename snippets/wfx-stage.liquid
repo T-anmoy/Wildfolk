@@ -1,0 +1,22 @@
+{%- comment -%} Product page: the living jar in its own landscape. Falls back to a still jar without WebGL. {%- endcomment -%}
+{%- liquid
+  assign scene = 'wfx-scene-edge.webp'
+  if tone == 'dark'
+    assign scene = 'wfx-scene-deep.webp'
+  endif
+  assign weight = product.metafields.wildfolk.net_weight_g.value | default: 250
+-%}
+<div class="wfx-pstage wfx wfx--deep">
+  <wfx-jar
+    data-tone-a="{{ tone }}" data-scene-a="{{ scene | asset_url }}" data-logo="{{ 'wfx-logo-dark.svg' | asset_url }}"
+    data-name-a="{% render 'wfx-short-name', product: product %}" data-kind-a="{{ product.title | split: ' — ' | first | escape }}"
+    data-foot-a="Sundarbans, West Bengal   {{ weight }} g" data-blur="2.3" data-dim=".9"
+  >
+    <div class="wfx-still" style="background-image:url({{ scene | asset_url }})"><img src="{{ 'wfx-jar-' | append: tone | append: '.webp' | asset_url }}" alt="{{ product.title | escape }}, {{ weight }} g jar" width="900" height="1116"></div>
+    <canvas aria-hidden="true"></canvas>
+    <div data-jar-grip tabindex="0" role="img" aria-label="Interactive jar of {{ product.title | escape }}. Drag to turn it, or use the left and right arrow keys to tilt it."></div>
+  </wfx-jar>
+  <p class="wfx-tilt">Hold and tilt the jar</p>
+</div>
+<script src="{{ 'wfx-gl.js' | asset_url }}" defer="defer"></script>
+<script src="{{ 'wfx-jar.js' | asset_url }}" defer="defer"></script>

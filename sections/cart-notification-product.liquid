@@ -3,14 +3,17 @@
     <div id="cart-notification-product-{{ item.key }}" class="cart-item">
       {%- if item.image -%}
         <div class="cart-notification-product__image global-media-settings">
-          <img
+          {%- capture wfx_thumb -%}{%- render 'wfx-thumb', product: item.product -%}{%- endcapture -%}
+{%- if wfx_thumb != blank -%}{{ wfx_thumb }}{%- else -%}
+<img
             src="{{ item.image | image_url: width: 140 }}"
             alt="{{ item.image.alt | escape }}"
             width="70"
             height="{{ 70 | divided_by: item.image.aspect_ratio | ceil }}"
             loading="lazy"
           >
-        </div>
+
+{%- endif -%}        </div>
       {%- endif -%}
       <div>
         {%- if settings.show_vendor -%}

@@ -1,0 +1,54 @@
+{%- assign wfx_show = true -%}
+{%- if section.settings.only_collection != blank and collection.handle != section.settings.only_collection.handle -%}{%- assign wfx_show = false -%}{%- endif -%}
+{%- if wfx_show -%}
+<section class="wfx wfx-pair">
+  {%- if section.settings.heading != blank -%}<div class="wfx-wrap wfx-pair__head"><h2 class="wfx-d2" data-words>{{ section.settings.heading | escape }}</h2></div>{%- endif -%}
+  <div class="wfx-pair__cols">
+    {%- for i in (1..2) -%}
+      {%- liquid
+        assign key = 'product_' | append: i
+        assign p = section.settings[key]
+        capture tone
+          render 'wfx-jar-tone', product: p
+        endcapture
+        assign tone = tone | strip | default: 'light'
+      -%}
+      {%- if p != blank -%}
+        <article class="wfx-pair__col wfx-pair__col--{{ tone }}">
+          <img src="{{ 'wfx-jar-' | append: tone | append: '.webp' | asset_url }}" alt="{{ p.title | escape }}" width="900" height="1116" loading="lazy">
+          <h3 class="wfx-d2">{% render 'wfx-short-name', product: p %}</h3>
+          <dl class="wfx-label">
+            {%- for block in section.blocks -%}
+              {%- assign value = block.settings.first -%}
+              {%- if i == 2 -%}{%- assign value = block.settings.second -%}{%- endif -%}
+              {%- if value != blank -%}<div {% if i == 1 %}{{ block.shopify_attributes }}{% endif %}><dt>{{ block.settings.name | escape }}</dt><dd>{{ value | escape }}</dd></div>{%- endif -%}
+            {%- endfor -%}
+          </dl>
+          <a class="wfx-btn{% if tone == 'light' %} wfx-btn--ink{% endif %}" href="{{ p.url }}">See {% render 'wfx-short-name', product: p %}</a>
+        </article>
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+</section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Two harvests side by side",
+  "tag": "section",
+  "settings": [
+    { "type": "collection", "id": "only_collection", "label": "Show only on this collection page", "info": "Optional. Keeps honey stories off future collections." },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Same mangroves. Different expressions." },
+    { "type": "product", "id": "product_1", "label": "First harvest" },
+    { "type": "product", "id": "product_2", "label": "Second harvest" }
+  ],
+  "blocks": [
+    { "type": "row", "name": "Comparison row", "settings": [
+      { "type": "text", "id": "name", "label": "Name", "default": "Flavour" },
+      { "type": "text", "id": "first", "label": "First harvest" },
+      { "type": "text", "id": "second", "label": "Second harvest" }
+    ] }
+  ],
+  "presets": [{ "name": "Two harvests side by side", "blocks": [{ "type": "row" }] }]
+}
+{% endschema %}

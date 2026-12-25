@@ -1,0 +1,50 @@
+{%- liquid
+  assign shelf = section.settings.collection
+  if section.settings.use_page_collection and collection != blank
+    assign shelf = collection
+  endif
+  assign count = shelf.products_count
+  assign cols = count | at_least: 2 | at_most: section.settings.columns
+-%}
+{%- if shelf != blank and count > 0 -%}
+  <section class="wfx wfx-shelf{% if section.settings.tone != 'salt' %} wfx--{{ section.settings.tone }}{% endif %}">
+    <div class="wfx-wrap wfx-pad">
+      {%- paginate shelf.products by 24 -%}
+        <div class="wfx-shelf__head">
+          {%- if section.settings.use_page_collection -%}
+            <h1 class="wfx-d1" data-words>{{ section.settings.heading | default: shelf.title | escape }}</h1>
+          {%- else -%}
+            <h2 class="wfx-d2" data-words>{{ section.settings.heading | default: shelf.title | escape }}</h2>
+          {%- endif -%}
+          {%- if section.settings.text != blank -%}<div class="wfx-lead">{{ section.settings.text }}</div>{%- endif -%}
+        </div>
+        <div class="wfx-shelf__grid" style="--cols:{{ cols }}">
+          {%- for product in shelf.products -%}
+            {%- unless section.settings.skip_current and template.name == 'product' and product.url contains request.path -%}{%- render 'wfx-card', product: product -%}{%- endunless -%}
+          {%- endfor -%}
+        </div>
+        {%- if section.settings.use_page_collection and paginate.pages > 1 -%}{%- render 'pagination', paginate: paginate, anchor: '' -%}{%- endif -%}
+      {%- endpaginate -%}
+    </div>
+  </section>
+{%- elsif request.design_mode -%}
+  <div class="wfx wfx-wrap wfx-pad"><p>Choose a collection. The shelf stays hidden from customers while it is empty.</p></div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Product shelf",
+  "tag": "section",
+  "settings": [
+    { "type": "paragraph", "content": "Grows with the range. Add products to the collection and they appear here; an empty collection shows nothing to customers." },
+    { "type": "checkbox", "id": "use_page_collection", "label": "Use the collection of the page being viewed", "default": false },
+    { "type": "collection", "id": "collection", "label": "Collection" },
+    { "type": "text", "id": "heading", "label": "Heading", "info": "Leave empty to use the collection name." },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "range", "id": "columns", "min": 2, "max": 5, "step": 1, "label": "Most columns on desktop", "default": 4 },
+    { "type": "checkbox", "id": "skip_current", "label": "On product pages, hide the product being viewed", "default": true },
+    { "type": "select", "id": "tone", "label": "Ground", "default": "salt", "options": [{ "value": "salt", "label": "Salt" }, { "value": "silt", "label": "Silt" }, { "value": "honey", "label": "Honey" }, { "value": "deep", "label": "Deep forest" }] }
+  ],
+  "presets": [{ "name": "Product shelf" }]
+}
+{% endschema %}

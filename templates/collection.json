@@ -1,147 +1,91 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
-    "main-collection-banner": {
-      "type": "main-collection-banner",
-      "custom_css": [
-        ".collection-hero__description {display: block !important; columns: 1 !important; max-width: 680px; font-style: normal !important; text-align: left; line-height: 1.65;}",
-        ".collection-hero__description > * {display: block !important; width: 100% !important; float: none !important; font-style: normal !important; border: 0 !important; padding: 0 !important; margin: 0 0 12px !important;}"
-      ],
+    "shelf": {
+      "type": "wfx-shelf",
       "settings": {
-        "show_collection_description": true,
-        "show_collection_image": false,
-        "color_scheme": "scheme-1"
+        "use_page_collection": true,
+        "heading": "",
+        "text": "",
+        "columns": 4,
+        "tone": "salt"
       }
     },
-    "main-collection-product-grid": {
-      "type": "main-collection-product-grid",
-      "settings": {
-        "products_per_page": 16,
-        "columns_desktop": 2,
-        "columns_mobile": "2",
-        "color_scheme": "scheme-2",
-        "image_ratio": "square",
-        "image_shape": "default",
-        "show_secondary_image": false,
-        "show_vendor": false,
-        "show_rating": false,
-        "quick_add": "standard",
-        "enable_filtering": false,
-        "filter_type": "horizontal",
-        "enable_sorting": false,
-        "padding_top": 20,
-        "padding_bottom": 68
-      }
-    },
-    "multicolumn_pfJM74": {
-      "type": "multicolumn",
+    "pair": {
+      "type": "wfx-pair",
       "blocks": {
-        "column_d3B8eJ": {
-          "type": "column",
+        "row_1": {
+          "type": "row",
           "settings": {
-            "title": "<strong>01 / TENDED HARVEST</strong>",
-            "text": "<h4>For the lighter palate.</h4><p>Floral sweetness, a gentle tangy-saline finish and a silky, fluid texture.</p><p>Managed hives · Forest-edge forage</p>",
-            "link_label": "Explore Tended Harvest",
-            "link": "shopify://products/honey"
+            "name": "Where",
+            "first": "Managed hives along the forest edge",
+            "second": "Wild combs within the mangrove landscape"
           }
         },
-        "column_XhBbjf": {
-          "type": "column",
+        "row_2": {
+          "type": "row",
           "settings": {
-            "title": "<strong>02 / WILDCRAFTED</strong>",
-            "text": "<h4>For the bolder palate.</h4><p>A deeper, smoky-sweet character with a subtle herbal finish and fuller body.</p><p>Wild comb · Traditional knowledge</p>",
-            "link_label": "Explore Wildcrafted",
-            "link": "shopify://products/mangrove-honey-wildcrafted"
+            "name": "Gathered by",
+            "first": "Local beekeepers",
+            "second": "Traditional Mouley honey hunters"
+          }
+        },
+        "row_3": {
+          "type": "row",
+          "settings": {
+            "name": "Flavour",
+            "first": "Delicate floral sweetness, a subtle tangy-saline finish",
+            "second": "Bold, smoky-sweet, a subtle herbal finish"
+          }
+        },
+        "row_4": {
+          "type": "row",
+          "settings": {
+            "name": "Texture",
+            "first": "Silky, fluid and naturally runny",
+            "second": "Rich, fluid and full-bodied"
+          }
+        },
+        "row_5": {
+          "type": "row",
+          "settings": {
+            "name": "Aroma",
+            "first": "Fresh blossom, soft earthy warmth",
+            "second": "Deep woodsy notes, tidal earth, wild blossom"
           }
         }
       },
       "block_order": [
-        "column_d3B8eJ",
-        "column_XhBbjf"
+        "row_1",
+        "row_2",
+        "row_3",
+        "row_4",
+        "row_5"
       ],
-      "name": "t:sections.multicolumn.presets.name",
       "settings": {
-        "title": "<strong>Which harvest speaks to you?</strong>",
-        "heading_size": "h1",
-        "image_width": "half",
-        "image_ratio": "adapt",
-        "button_label": "",
-        "button_link": "",
-        "columns_desktop": 2,
-        "column_alignment": "left",
-        "background_style": "primary",
-        "color_scheme": "scheme-4",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
+        "heading": "Which harvest speaks to you?",
+        "product_1": "honey",
+        "product_2": "mangrove-honey-wildcrafted",
+        "only_collection": "honey"
       }
     },
-    "rich_text_RThfFx": {
-      "type": "rich-text",
-      "blocks": {
-        "caption_bBTdWb": {
-          "type": "caption",
-          "settings": {
-            "caption": "NAMED-ORIGIN, ALWAYS",
-            "text_style": "caption-with-letter-spacing",
-            "text_size": "medium"
-          }
-        },
-        "heading_UPiY6Q": {
-          "type": "heading",
-          "settings": {
-            "heading": "<strong>Every harvest begins with a place.</strong>",
-            "heading_size": "h1"
-          }
-        },
-        "text_NnCK3E": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Tended Harvest begins with managed hives along the Sundarbans forest edge. Wildcrafted draws on traditional wild-comb honey gathering in the mangrove landscape.</p><p>Explore the place, traditions and people behind both harvests.</p><p></p>"
-          }
-        },
-        "button_PYm6WN": {
-          "type": "button",
-          "settings": {
-            "button_label": "EXPLORE HOW WE SOURCE",
-            "button_link": "shopify://pages/how-we-source",
-            "button_style_secondary": false,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
-          }
-        }
-      },
-      "block_order": [
-        "caption_bBTdWb",
-        "heading_UPiY6Q",
-        "text_NnCK3E",
-        "button_PYm6WN"
-      ],
-      "name": "t:sections.rich-text.presets.name",
+    "origin": {
+      "type": "wfx-split",
       "settings": {
-        "desktop_content_position": "left",
-        "content_alignment": "left",
-        "color_scheme": "scheme-1",
-        "full_width": true,
-        "padding_top": 48,
-        "padding_bottom": 48
+        "image": "shopify://shop_images/wildfolk_origin_desktop.webp",
+        "mobile": "shopify://shop_images/wildfolk_origin_mobile_52ea701d-706e-4884-a0d0-69494244a699.webp",
+        "layout": "wide",
+        "heading": "Every harvest begins with a place.",
+        "text": "<p>Tended Harvest begins with managed hives along the Sundarbans forest edge. Wildcrafted draws on traditional wild-comb honey gathering in the mangrove landscape.</p>",
+        "button": "How we source",
+        "link": "/pages/how-we-source",
+        "tone": "salt",
+        "only_collection": "honey"
       }
     }
   },
   "order": [
-    "main-collection-banner",
-    "main-collection-product-grid",
-    "multicolumn_pfJM74",
-    "rich_text_RThfFx"
+    "shelf",
+    "pair",
+    "origin"
   ]
 }

@@ -1,0 +1,37 @@
+<section class="wfx wfx-q{% if section.settings.tone != 'salt' %} wfx--{{ section.settings.tone }}{% endif %}">
+  <div class="wfx-wrap wfx-pad wfx-q__grid">
+    <div class="wfx-q__head">
+      <h2 class="wfx-d2" data-words>{{ section.settings.heading | escape }}</h2>
+      {%- if section.settings.button != blank -%}<a class="wfx-btn wfx-btn--ink" href="{{ section.settings.link }}">{{ section.settings.button | escape }}</a>{%- endif -%}
+    </div>
+    <div>
+      {%- for block in section.blocks -%}
+        <details {{ block.shopify_attributes }}{% if forloop.first and section.settings.open_first %} open{% endif %}>
+          <summary>{{ block.settings.question | escape }}</summary>
+          <div class="wfx-q__a">{{ block.settings.answer }}</div>
+        </details>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Questions",
+  "tag": "section",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Before you choose" },
+    { "type": "checkbox", "id": "open_first", "label": "Open the first answer", "default": true },
+    { "type": "text", "id": "button", "label": "Button label" },
+    { "type": "url", "id": "link", "label": "Button link" },
+    { "type": "select", "id": "tone", "label": "Ground", "default": "honey", "options": [{ "value": "salt", "label": "Salt" }, { "value": "silt", "label": "Silt" }, { "value": "honey", "label": "Honey" }, { "value": "deep", "label": "Deep forest" }] }
+  ],
+  "blocks": [
+    { "type": "question", "name": "Question", "settings": [
+      { "type": "text", "id": "question", "label": "Question", "default": "Where does the honey come from?" },
+      { "type": "richtext", "id": "answer", "label": "Answer" }
+    ] }
+  ],
+  "presets": [{ "name": "Questions", "blocks": [{ "type": "question" }] }]
+}
+{% endschema %}

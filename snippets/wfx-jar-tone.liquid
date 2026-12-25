@@ -1,0 +1,20 @@
+{%- comment -%}
+  Which honey jar represents this product: "light", "dark", or nothing.
+  1. Product metafield wildfolk.honey_tone (light / dark) when it exists.
+  2. Otherwise the product template (tended-harvest / wildcrafted).
+  Products without a tone (rice, dal, oil, jaggery…) use their own photos everywhere.
+{%- endcomment -%}
+{%- liquid
+  assign tone = product.metafields.wildfolk.honey_tone.value | downcase
+  if tone == blank
+    case product.template_suffix
+      when 'tended-harvest'
+        assign tone = 'light'
+      when 'wildcrafted'
+        assign tone = 'dark'
+    endcase
+  endif
+  if tone == 'light' or tone == 'dark'
+    echo tone
+  endif
+-%}

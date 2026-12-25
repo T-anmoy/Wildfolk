@@ -1,0 +1,23 @@
+<section class="wfx wfx-comb">
+  <div class="wfx-comb__img wfx-comb__base">{%- render 'wfx-pic', image: section.settings.image, mobile: section.settings.mobile -%}</div>
+  <div class="wfx-comb__img wfx-comb__lit" aria-hidden="true">{%- render 'wfx-pic', image: section.settings.image, mobile: section.settings.mobile, decorative: true -%}</div>
+  <div class="wfx-comb__copy">
+    <h2 class="wfx-d2" data-words>{{ section.settings.heading | escape }}</h2>
+    {%- if section.settings.text != blank -%}<div class="wfx-lead" data-in>{{ section.settings.text }}</div>{%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Light on the comb",
+  "tag": "section",
+  "settings": [
+    { "type": "paragraph", "content": "The photo sits in the dark. The visitor's cursor, or scrolling on a phone, carries the light." },
+    { "type": "image_picker", "id": "image", "label": "Photo" },
+    { "type": "image_picker", "id": "mobile", "label": "Phone photo" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Place. Season. People. Harvest." },
+    { "type": "richtext", "id": "text", "label": "Text" }
+  ],
+  "presets": [{ "name": "Light on the comb" }]
+}
+{% endschema %}

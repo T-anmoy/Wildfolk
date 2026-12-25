@@ -1,0 +1,18 @@
+{%- capture tone -%}{%- render 'wfx-jar-tone', product: product -%}{%- endcapture -%}
+{%- assign jar = false -%}
+{%- if settings.wfx_jar_images and tone != blank -%}{%- assign jar = true -%}{%- endif -%}
+<article class="wfx-card{% if jar %} wfx-card--jar wfx-card--{{ tone }}{% endif %}">
+  <div class="wfx-card__pic">
+    {%- if jar -%}
+      <img src="{{ 'wfx-jar-' | append: tone | append: '.webp' | asset_url }}" alt="{{ product.title | escape }}" width="900" height="1116" loading="lazy">
+    {%- elsif product.featured_image != blank -%}
+      <img src="{{ product.featured_image | image_url: width: 800 }}" srcset="{{ product.featured_image | image_url: width: 400 }} 400w, {{ product.featured_image | image_url: width: 800 }} 800w, {{ product.featured_image | image_url: width: 1200 }} 1200w" sizes="(min-width: 990px) 30vw, 50vw" alt="{{ product.featured_image.alt | default: product.title | escape }}" width="{{ product.featured_image.width }}" height="{{ product.featured_image.height }}" loading="lazy">
+    {%- endif -%}
+  </div>
+  <div class="wfx-card__row">
+    <h3 class="wfx-d3"><a href="{{ product.url }}">{% render 'wfx-short-name', product: product %}</a></h3>
+    <p class="wfx-card__price">{% if product.available %}{% if product.price_varies %}from {% endif %}{{ product.price_min | money }}{% else %}{{ 'products.product.sold_out' | t }}{% endif %}</p>
+  </div>
+  {%- assign hook = product.metafields.wildfolk.hook.value -%}
+  {%- if hook != blank -%}<p>{{ hook | escape }}</p>{%- endif -%}
+</article>

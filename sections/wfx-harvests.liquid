@@ -1,0 +1,93 @@
+{%- liquid
+  assign one = section.settings.product_1
+  assign two = section.settings.product_2
+  capture tone_1
+    render 'wfx-jar-tone', product: one
+  endcapture
+  capture tone_2
+    render 'wfx-jar-tone', product: two
+  endcapture
+  assign tone_1 = tone_1 | strip | default: 'light'
+  assign tone_2 = tone_2 | strip | default: 'dark'
+  assign w1 = one.metafields.wildfolk.net_weight_g.value | default: 250
+  assign w2 = two.metafields.wildfolk.net_weight_g.value | default: 250
+-%}
+{%- if one != blank -%}
+  <script src="{{ 'product-form.js' | asset_url }}" defer="defer"></script>
+  <section class="wfx wfx-harvests{% if two == blank %} wfx-harvests--one{% endif %}" id="harvests" aria-label="{{ section.settings.label | escape }}">
+    <div class="wfx-harvests__stage">
+      <wfx-jar
+        data-out="0" data-blur="2.3" data-dim=".84" data-logo="{{ 'wfx-logo-dark.svg' | asset_url }}"
+        data-tone-a="{{ tone_1 }}" data-scene-a="{{ 'wfx-scene-edge.webp' | asset_url }}" data-name-a="{% render 'wfx-short-name', product: one %}" data-kind-a="{{ one.title | split: ' — ' | first | escape }}" data-foot-a="Sundarbans, West Bengal   {{ w1 }} g"
+        {% if two != blank %}data-tone-b="{{ tone_2 }}" data-scene-b="{{ 'wfx-scene-deep.webp' | asset_url }}" data-name-b="{% render 'wfx-short-name', product: two %}" data-kind-b="{{ two.title | split: ' — ' | first | escape }}" data-foot-b="Sundarbans, West Bengal   {{ w2 }} g"{% endif %}
+      >
+        <div class="wfx-still" style="background-image:url({{ 'wfx-scene-edge.webp' | asset_url }})"><img src="{{ 'wfx-jar-' | append: tone_1 | append: '.webp' | asset_url }}" alt="" width="900" height="1116" loading="lazy"></div>
+        {%- if two != blank -%}<div class="wfx-still wfx-still--deep" style="background-image:url({{ 'wfx-scene-deep.webp' | asset_url }})"><img src="{{ 'wfx-jar-' | append: tone_2 | append: '.webp' | asset_url }}" alt="" width="900" height="1116" loading="lazy"></div>{%- endif -%}
+        <canvas aria-hidden="true"></canvas>
+        <div data-jar-grip tabindex="0" role="img" aria-label="Interactive honey jar. Drag to turn it, or use the left and right arrow keys to tilt it."></div>
+      </wfx-jar>
+      <div class="wfx-harvests__shade"></div>
+      <p class="wfx-tilt">Hold and tilt the jar</p>
+      {%- for i in (1..2) -%}
+        {%- liquid
+          if i == 1
+            assign p = one
+            assign where = section.settings.where_1
+            assign taste = section.settings.taste_1
+            assign w = w1
+          else
+            assign p = two
+            assign where = section.settings.where_2
+            assign taste = section.settings.taste_2
+            assign w = w2
+          endif
+        -%}
+        {%- if p != blank -%}
+          <article class="wfx-harvest{% if i == 1 %} is-on{% endif %}">
+            {%- if where != blank -%}<p class="wfx-harvest__where">{{ where | escape }}</p>{%- endif -%}
+            <h2 class="wfx-harvest__name"><a href="{{ p.url }}">{% render 'wfx-short-name', product: p %}</a></h2>
+            {%- if taste != blank -%}<p class="wfx-harvest__taste">{{ taste | escape }}</p>{%- endif -%}
+            <div class="wfx-harvest__buy">
+              {%- render 'wfx-buy', product: p, section_id: section.id -%}
+              <p class="wfx-harvest__price">{{ p.selected_or_first_available_variant.price | money }}<small>{{ w }} g</small></p>
+              <a class="wfx-link wfx-harvest__more" href="{{ p.url }}">See this harvest</a>
+            </div>
+          </article>
+        {%- endif -%}
+      {%- endfor -%}
+      {%- if two != blank -%}
+        <div class="wfx-depth">
+          <button type="button" aria-pressed="true">{{ section.settings.stop_1 | escape }}</button>
+          <span class="wfx-depth__rail" aria-hidden="true"><i></i></span>
+          <button type="button" aria-pressed="false">{{ section.settings.stop_2 | escape }}</button>
+        </div>
+      {%- endif -%}
+    </div>
+  </section>
+  <script src="{{ 'wfx-gl.js' | asset_url }}" defer="defer"></script>
+  <script src="{{ 'wfx-jar.js' | asset_url }}" defer="defer"></script>
+{%- elsif request.design_mode -%}
+  <div class="wfx wfx-wrap wfx-pad"><p>Choose the first product to show the living jar.</p></div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Living jars",
+  "tag": "section",
+  "limit": 1,
+  "settings": [
+    { "type": "text", "id": "label", "label": "Section name (screen readers)", "default": "Choose your harvest" },
+    { "type": "header", "content": "At the forest edge" },
+    { "type": "product", "id": "product_1", "label": "Product" },
+    { "type": "text", "id": "where_1", "label": "Place line", "default": "At the forest edge" },
+    { "type": "textarea", "id": "taste_1", "label": "Taste", "default": "Lighter, floral and gently tangy." },
+    { "type": "text", "id": "stop_1", "label": "Trail label", "default": "Forest edge" },
+    { "type": "header", "content": "Deep in the forest" },
+    { "type": "product", "id": "product_2", "label": "Product (optional)" },
+    { "type": "text", "id": "where_2", "label": "Place line", "default": "Deep in the forest" },
+    { "type": "textarea", "id": "taste_2", "label": "Taste", "default": "Deeper, bolder and smoky-sweet." },
+    { "type": "text", "id": "stop_2", "label": "Trail label", "default": "Deep forest" }
+  ],
+  "presets": [{ "name": "Living jars" }]
+}
+{% endschema %}

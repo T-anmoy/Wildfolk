@@ -1,0 +1,36 @@
+{%- assign wfx_show = true -%}
+{%- if section.settings.only_collection != blank and collection.handle != section.settings.only_collection.handle -%}{%- assign wfx_show = false -%}{%- endif -%}
+{%- if wfx_show -%}
+<section class="wfx wfx-split{% if section.settings.tone != 'salt' %} wfx--{{ section.settings.tone }}{% endif %}{% if section.settings.layout == 'flip' %} wfx-split--flip{% elsif section.settings.layout == 'wide' or section.settings.image == blank %} wfx-split--wide{% endif %}">
+  <div class="wfx-wrap wfx-pad wfx-split__grid">
+    {%- if section.settings.image != blank -%}
+      {%- capture sizes -%}{%- if section.settings.layout == 'wide' -%}100vw{%- else -%}(min-width: 990px) 48vw, 100vw{%- endif -%}{%- endcapture -%}
+      <div class="wfx-split__media" data-frame>{%- render 'wfx-pic', image: section.settings.image, mobile: section.settings.mobile, sizes: sizes -%}</div>
+    {%- endif -%}
+    <div class="wfx-split__copy">
+      <h2 class="wfx-d2" data-words>{{ section.settings.heading | escape }}</h2>
+      <div class="wfx-lead" data-in>{{ section.settings.text }}</div>
+      {%- if section.settings.button != blank -%}<a class="wfx-btn{% if section.settings.tone == 'honey' or section.settings.tone == 'salt' or section.settings.tone == 'silt' %} wfx-btn--ink{% endif %}" href="{{ section.settings.link }}">{{ section.settings.button | escape }}</a>{%- endif -%}
+    </div>
+  </div>
+</section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Photo and words",
+  "tag": "section",
+  "settings": [
+    { "type": "collection", "id": "only_collection", "label": "Show only on this collection page", "info": "Optional. Keeps honey stories off future collections." },
+    { "type": "image_picker", "id": "image", "label": "Photo" },
+    { "type": "image_picker", "id": "mobile", "label": "Phone photo" },
+    { "type": "select", "id": "layout", "label": "Layout", "default": "left", "options": [{ "value": "left", "label": "Photo left" }, { "value": "flip", "label": "Photo right" }, { "value": "wide", "label": "Photo full width, words below" }] },
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "text", "id": "button", "label": "Button label" },
+    { "type": "url", "id": "link", "label": "Button link" },
+    { "type": "select", "id": "tone", "label": "Ground", "default": "salt", "options": [{ "value": "salt", "label": "Salt" }, { "value": "silt", "label": "Silt" }, { "value": "honey", "label": "Honey" }, { "value": "deep", "label": "Deep forest" }] }
+  ],
+  "presets": [{ "name": "Photo and words" }]
+}
+{% endschema %}

@@ -1,227 +1,190 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
-    "wf_hero_LhXHCa": {
-      "type": "wf-hero",
-      "name": "Wildfolk hero",
-      "settings": {
-        "priority_load": true,
-        "eyebrow": "HOW WE SOURCE",
-        "heading": "Two harvests. One landscape. Different ways of reaching the jar.",
-        "text": "<p>Wildfolk’s mangrove honeys begin in the Sundarbans, but each follows a different path — one through tended hives along the forest edge, the other through traditional wild-comb honey gathering within the mangrove landscape.</p><p>Different methods. Different character. One commitment to keeping origin visible.</p><p></p>",
-        "button_label": "",
-        "button_link": "",
-        "button_label_secondary": "",
-        "button_link_secondary": "",
-        "color_scheme": "scheme-1"
-      }
-    },
-    "wf_origin_AMwJj7": {
-      "type": "wf-origin",
-      "name": "Wildfolk origin",
+    "hero": {
+      "type": "wfx-page-hero",
       "settings": {
         "image": "shopify://shop_images/how_we_source_landscape.webp",
-        "eyebrow": "THE SOURCE LANDSCAPE",
-        "heading": "It starts with the Sundarbans.",
-        "text": "<p>The Sundarbans is a landscape shaped by mangrove forests, tidal waters and seasonal flowering flora.</p><p>For Wildfolk, origin is not background information. It shapes how each harvest is gathered and the character carried forward in every jar.</p><p></p>",
-        "origin_name": "Sundarbans Mangrove Landscape",
-        "location_label": "West Bengal, India",
-        "color_scheme": ""
+        "heading": "Two harvests. One landscape.",
+        "text": "<p>One reaches the jar through tended hives along the forest edge, the other through traditional wild-comb honey gathering within the mangroves.</p>"
       }
     },
-    "main": {
-      "type": "main-page",
-      "disabled": true,
-      "settings": {
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
-    "multicolumn_qtWNjY": {
-      "type": "multicolumn",
+    "origin": {
+      "type": "wfx-statement",
       "blocks": {
-        "column_3P3H6Y": {
-          "type": "column",
+        "row_1": {
+          "type": "row",
           "settings": {
-            "title": "<strong>Tended Harvest</strong>",
-            "text": "<p>Managed hives. Wild forage.</p><p>Local beekeepers tend hives along the forest edge while bees forage across the surrounding mangrove landscape.</p><p>Lighter · Floral · Silky</p><p></p>",
-            "link_label": "EXPLORE TENDED HARVEST",
-            "link": "shopify://products/honey"
+            "name": "Place",
+            "value": "Sundarbans mangrove landscape, West Bengal"
           }
         },
-        "column_BXPjFy": {
-          "type": "column",
+        "row_2": {
+          "type": "row",
           "settings": {
-            "title": "<strong>Wildcrafted</strong>",
-            "text": "<p>Wild comb. Traditional knowledge.</p><p>Traditional Mouley honey hunters gather honey from wild combs across the Sundarbans during the harvest season.</p><p>Bold · Smoky-sweet · Full-bodied</p>",
-            "link_label": "EXPLORE WILDCRAFTED",
-            "link": "shopify://products/mangrove-honey-wildcrafted"
+            "name": "Harvests",
+            "value": "Tended hives at the forest edge, wild comb within the forest"
+          }
+        },
+        "row_3": {
+          "type": "row",
+          "settings": {
+            "name": "Packed by",
+            "value": "Rural women’s groups in West Bengal, by hand"
           }
         }
       },
       "block_order": [
-        "column_3P3H6Y",
-        "column_BXPjFy"
+        "row_1",
+        "row_2",
+        "row_3"
       ],
-      "name": "t:sections.multicolumn.presets.name",
       "settings": {
-        "title": "Same mangroves. Different expressions.",
-        "heading_size": "h1",
-        "image_width": "full",
-        "image_ratio": "adapt",
-        "button_label": "",
-        "button_link": "",
-        "columns_desktop": 2,
-        "column_alignment": "left",
-        "background_style": "primary",
-        "color_scheme": "scheme-2",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
+        "show_bengali": true,
+        "heading": "It starts with the Sundarbans.",
+        "text": "<p>The Sundarbans is a landscape shaped by mangrove forests, tidal waters and seasonal flowering flora.</p><p>For Wildfolk, origin is not background information. It shapes how each harvest is gathered and the character carried forward in every jar.</p>",
+        "tone": "salt"
       }
     },
-    "wf_process_czFBXC": {
-      "type": "wf-process",
+    "pair": {
+      "type": "wfx-pair",
       "blocks": {
-        "step_XEFJMF": {
+        "row_1": {
+          "type": "row",
+          "settings": {
+            "name": "Where",
+            "first": "Managed hives along the forest edge",
+            "second": "Wild combs within the mangrove landscape"
+          }
+        },
+        "row_2": {
+          "type": "row",
+          "settings": {
+            "name": "Gathered by",
+            "first": "Local beekeepers",
+            "second": "Traditional Mouley honey hunters"
+          }
+        },
+        "row_3": {
+          "type": "row",
+          "settings": {
+            "name": "Flavour",
+            "first": "Delicate floral sweetness, a subtle tangy-saline finish",
+            "second": "Bold, smoky-sweet, a subtle herbal finish"
+          }
+        },
+        "row_4": {
+          "type": "row",
+          "settings": {
+            "name": "Texture",
+            "first": "Silky, fluid and naturally runny",
+            "second": "Rich, fluid and full-bodied"
+          }
+        },
+        "row_5": {
+          "type": "row",
+          "settings": {
+            "name": "Aroma",
+            "first": "Fresh blossom, soft earthy warmth",
+            "second": "Deep woodsy notes, tidal earth, wild blossom"
+          }
+        }
+      },
+      "block_order": [
+        "row_1",
+        "row_2",
+        "row_3",
+        "row_4",
+        "row_5"
+      ],
+      "settings": {
+        "heading": "Same mangroves. Different expressions.",
+        "product_1": "honey",
+        "product_2": "mangrove-honey-wildcrafted"
+      }
+    },
+    "journey": {
+      "type": "wfx-thread",
+      "blocks": {
+        "step_1": {
           "type": "step",
           "settings": {
             "title": "Forage",
-            "text": "<p>Bees move through the mangrove landscape, gathering nectar from the season’s flowering flora.</p><p></p>"
+            "text": "<p>Bees move through the mangrove landscape, gathering nectar from the season’s flowering flora.</p>",
+            "image": "shopify://shop_images/our_story_values.webp"
           }
         },
-        "step_UMRgtT": {
+        "step_2": {
           "type": "step",
           "settings": {
             "title": "Harvest",
-            "text": "<p>Each honey follows its own path — tended hives along the forest edge or traditional wild-comb gathering within the mangrove landscape.</p><p></p>"
+            "text": "<p>Each harvest follows its own tradition: tended hives at the forest edge, or wild-comb gathering deeper within the mangrove landscape.</p>",
+            "image": "shopify://shop_images/wildcraft_page.webp"
           }
         },
-        "step_C8X8xR": {
+        "step_3": {
           "type": "step",
           "settings": {
-            "title": "Handle",
-            "text": "<p>After harvest, the honey is carefully handled and prepared for packing while preserving the character of the harvest.</p><p></p>"
+            "title": "Prepare",
+            "text": "<p>After harvest, the honey is handled with care to preserve its natural character.</p>"
           }
         },
-        "step_Xgfzra": {
+        "step_4": {
           "type": "step",
           "settings": {
             "title": "Pack",
-            "text": "<p>Each jar is carefully packed by rural women’s groups in West Bengal.</p><p></p>"
+            "text": "<p>Each jar is hand-packed by rural women’s groups in West Bengal.</p>",
+            "image": "shopify://shop_images/our_story_people_and_process.webp"
           }
         },
-        "step_Yg8qfF": {
+        "step_5": {
           "type": "step",
           "settings": {
             "title": "Deliver",
-            "text": "<p>From source to doorstep, Wildfolk keeps the journey simple, traceable and close to its origin.</p>"
+            "text": "<p>From origin to doorstep, Wildfolk keeps the journey simple, traceable and close to its source.</p>",
+            "image": "shopify://shop_images/why_wildfolk_exist.webp"
           }
         }
       },
       "block_order": [
-        "step_XEFJMF",
-        "step_UMRgtT",
-        "step_C8X8xR",
-        "step_Xgfzra",
-        "step_Yg8qfF"
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4",
+        "step_5"
       ],
-      "name": "Wildfolk process",
       "settings": {
-        "eyebrow": "FROM BLOOM TO JAR",
-        "heading": "A journey worth keeping visible.",
-        "color_scheme": "scheme-4"
+        "heading": "A journey worth keeping visible."
       }
     },
-    "image_with_text_4Gy9an": {
-      "type": "image-with-text",
-      "blocks": {
-        "caption_G7emmV": {
-          "type": "caption",
-          "settings": {
-            "caption": "PEOPLE BEHIND THE HARVEST",
-            "text_style": "caption-with-letter-spacing",
-            "text_size": "medium"
-          }
-        },
-        "heading_qfzzza": {
-          "type": "heading",
-          "settings": {
-            "heading": "<strong>A landscape is only part of the story.</strong>",
-            "heading_size": "h2"
-          }
-        },
-        "text_XzbKRN": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Every harvest depends on people, knowledge and practices shaped around the landscape.</p><p>Tended Harvest involves local beekeepers caring for managed hives along the forest edge. Wildcrafted draws on traditional Mouley honey-hunting knowledge.</p><p>After harvest, each jar is packed by rural women’s groups in West Bengal. Keeping those people visible is part of keeping the product connected to its origin.</p>",
-            "text_style": "body"
-          }
-        }
-      },
-      "block_order": [
-        "caption_G7emmV",
-        "heading_qfzzza",
-        "text_XzbKRN"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
+    "people": {
+      "type": "wfx-split",
       "settings": {
-        "image": "shopify://shop_images/our_story_people_and_process.webp",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "zoom-in",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "middle",
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "scheme-1",
-        "color_scheme": "scheme-1",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "layout": "wide",
+        "heading": "Food should not lose its identity on the way to the shelf.",
+        "text": "<p>Wildfolk keeps provenance visible: the place, the harvest method and the people behind the product.</p><p>Every batch carries a source and a harvest story. Ask us where yours came from.</p>",
+        "button": "Ask about your jar",
+        "link": "/pages/contact",
+        "tone": "honey"
       }
     },
-    "wf_hive_QyN4HU": {
-      "type": "wf-hive",
-      "name": "Wildfolk hive",
+    "close": {
+      "type": "wfx-close",
       "settings": {
-        "statement": "Food should not lose its identity on the way to the shelf.",
-        "eyebrow": "NAMED-ORIGIN, ALWAYS",
-        "heading": "Place · Season · People · Harvest",
-        "text": "<p>Wildfolk keeps provenance visible — the place, the harvest method and the people behind the product.</p><p>Every batch carries a source and a harvest story. Ask us where yours came from.</p><p></p>",
-        "color_scheme": "scheme-6"
-      }
-    },
-    "wf_final_cta_MCzJQf": {
-      "type": "wf-final-cta",
-      "name": "Wildfolk final CTA",
-      "settings": {
-        "eyebrow": "CHOOSE YOUR HARVEST",
         "heading": "Two paths. Two expressions of the mangroves.",
-        "text": "<p>Start with the lighter, floral character of Tended Harvest — or explore the deeper, bolder profile of Wildcrafted.</p><p></p>",
-        "button_label": "SHOP THE HARVESTS",
-        "button_link": "shopify://collections/honey",
-        "color_scheme": "scheme-3"
+        "text": "<p>Start with the lighter, floral character of Tended Harvest, or explore the deeper, bolder profile of Wildcrafted.</p>",
+        "button": "Shop the harvests",
+        "link": "shopify://collections/honey",
+        "jars": true,
+        "tone": "deep"
       }
     }
   },
   "order": [
-    "wf_hero_LhXHCa",
-    "wf_origin_AMwJj7",
-    "main",
-    "multicolumn_qtWNjY",
-    "wf_process_czFBXC",
-    "image_with_text_4Gy9an",
-    "wf_hive_QyN4HU",
-    "wf_final_cta_MCzJQf"
+    "hero",
+    "origin",
+    "pair",
+    "journey",
+    "people",
+    "close"
   ]
 }

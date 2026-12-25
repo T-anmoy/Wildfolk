@@ -1,0 +1,34 @@
+<section class="wfx wfx-notes{% if section.settings.tone != 'salt' %} wfx--{{ section.settings.tone }}{% endif %}">
+  <div class="wfx-wrap wfx-pad">
+    {%- if section.settings.heading != blank -%}<div class="wfx-notes__head"><h2 class="wfx-d2" data-words>{{ section.settings.heading | escape }}</h2></div>{%- endif -%}
+    <ul>
+      {%- for block in section.blocks -%}
+        <li data-in style="--i:{{ forloop.index0 }}" {{ block.shopify_attributes }}>
+          <h3 class="wfx-d3">{{ block.settings.title | escape }}</h3>
+          <div class="wfx-lead">{{ block.settings.text }}</div>
+          {%- if block.settings.link != blank and block.settings.link_label != blank -%}<a class="wfx-link" href="{{ block.settings.link }}">{{ block.settings.link_label | escape }}</a>{%- endif -%}
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Ruled notes",
+  "tag": "section",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "select", "id": "tone", "label": "Ground", "default": "salt", "options": [{ "value": "salt", "label": "Salt" }, { "value": "silt", "label": "Silt" }, { "value": "honey", "label": "Honey" }, { "value": "deep", "label": "Deep forest" }] }
+  ],
+  "blocks": [
+    { "type": "note", "name": "Note", "settings": [
+      { "type": "text", "id": "title", "label": "Title" },
+      { "type": "richtext", "id": "text", "label": "Text" },
+      { "type": "text", "id": "link_label", "label": "Link label" },
+      { "type": "url", "id": "link", "label": "Link" }
+    ] }
+  ],
+  "presets": [{ "name": "Ruled notes", "blocks": [{ "type": "note" }] }]
+}
+{% endschema %}

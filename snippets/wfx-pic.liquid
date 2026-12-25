@@ -1,0 +1,21 @@
+{%- comment -%}
+  Responsive photo with an optional phone crop.
+  {% render 'wfx-pic', image: …, mobile: …, sizes: '50vw', eager: false, decorative: false %}
+{%- endcomment -%}
+{%- if image != blank -%}
+  {%- assign mob = mobile | default: image -%}
+  <picture>
+    {%- if mobile != blank -%}
+      <source media="(max-width: 749px)" srcset="{{ mob | image_url: width: 600 }} 600w, {{ mob | image_url: width: 1000 }} 1000w, {{ mob | image_url: width: 1400 }} 1400w" sizes="100vw">
+    {%- endif -%}
+    <img
+      src="{{ image | image_url: width: 1400 }}"
+      srcset="{{ image | image_url: width: 600 }} 600w, {{ image | image_url: width: 1000 }} 1000w, {{ image | image_url: width: 1600 }} 1600w, {{ image | image_url: width: 2400 }} 2400w"
+      sizes="{{ sizes | default: '100vw' }}"
+      alt="{% unless decorative %}{{ image.alt | escape }}{% endunless %}"
+      width="{{ image.width }}" height="{{ image.height }}"
+      style="object-position: {{ image.presentation.focal_point | default: '50% 50%' }}"
+      {% if eager %}fetchpriority="high"{% else %}loading="lazy" decoding="async"{% endif %}
+    >
+  </picture>
+{%- endif -%}

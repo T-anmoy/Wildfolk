@@ -1,0 +1,50 @@
+<footer class="wfx wfx--deep wfx-foot">
+  <div class="wfx-wrap">
+    <div class="wfx-foot__grid">
+      <div class="wfx-foot__say">
+        {%- if section.settings.heading != blank -%}<h2 class="wfx-d3">{{ section.settings.heading | escape }}</h2>{%- endif -%}
+        {%- if section.settings.show_clock -%}<p>In the Sundarbans it is <span data-sundarbans-clock></span></p>{%- endif -%}
+        {%- if section.settings.contact != blank -%}<div>{{ section.settings.contact }}</div>{%- endif -%}
+      </div>
+      {%- for block in section.blocks -%}
+        {%- if block.settings.menu != blank and block.settings.menu.links.size > 0 -%}
+          <nav aria-label="{{ block.settings.heading | escape }}" {{ block.shopify_attributes }}>
+            <h2>{{ block.settings.heading | escape }}</h2>
+            <ul>{%- for link in block.settings.menu.links -%}<li><a href="{{ link.url }}">{{ link.title | escape }}</a></li>{%- endfor -%}</ul>
+          </nav>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+    <img class="wfx-foot__logo" src="{{ 'wfx-logo-light.svg' | asset_url }}" alt="{{ shop.name | escape }}. From earth, through generations." width="4096" height="957" loading="lazy">
+    <div class="wfx-foot__base">
+      <p>© {{ 'now' | date: '%Y' }} {{ shop.name | escape }}{% if settings.wf_fssai_licence != blank %} &nbsp; FSSAI No. {{ settings.wf_fssai_licence | escape }}{% endif %}</p>
+      {%- if section.settings.show_policies and shop.policies.size > 0 -%}
+        <ul>{%- for policy in shop.policies -%}<li><a href="{{ policy.url }}">{{ policy.title | escape }}</a></li>{%- endfor -%}</ul>
+      {%- endif -%}
+      {%- if section.settings.show_payment and shop.enabled_payment_types.size > 0 -%}
+        <div class="wfx-foot__pay" aria-label="Payment methods">{%- for type in shop.enabled_payment_types -%}{{ type | payment_type_svg_tag }}{%- endfor -%}</div>
+      {%- endif -%}
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Wildfolk footer",
+  "enabled_on": { "groups": ["footer"] },
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Line" },
+    { "type": "checkbox", "id": "show_clock", "label": "Show the time in the Sundarbans", "default": true },
+    { "type": "richtext", "id": "contact", "label": "Contact" },
+    { "type": "checkbox", "id": "show_policies", "label": "Show policy links", "default": true },
+    { "type": "checkbox", "id": "show_payment", "label": "Show payment icons", "default": true }
+  ],
+  "blocks": [
+    { "type": "menu", "name": "Menu", "settings": [
+      { "type": "text", "id": "heading", "label": "Heading" },
+      { "type": "link_list", "id": "menu", "label": "Menu" }
+    ] }
+  ],
+  "presets": [{ "name": "Wildfolk footer" }]
+}
+{% endschema %}

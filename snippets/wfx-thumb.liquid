@@ -1,0 +1,9 @@
+{%- comment -%}
+  Small product picture for cart and lists. Honey products show the Wildfolk jar while
+  Theme settings → Wildfolk brand → "Use the 3D jar for honey" is on; everything else
+  uses the product photo. Outputs nothing when the caller should use its own image.
+{%- endcomment -%}
+{%- capture tone -%}{%- render 'wfx-jar-tone', product: product -%}{%- endcapture -%}
+{%- if settings.wfx_jar_images and tone != blank -%}
+  <img class="wfx-thumb cart-item__image" src="{{ 'wfx-jar-' | append: tone | append: '.webp' | asset_url }}" alt="" loading="lazy" width="300" height="372">
+{%- endif -%}

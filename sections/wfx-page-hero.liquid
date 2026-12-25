@@ -1,0 +1,26 @@
+<section class="wfx wfx-hero{% if section.settings.image == blank %} wfx-hero--plain{% endif %}"{% if section.settings.image != blank %} data-over{% endif %}>
+  {%- if section.settings.image != blank -%}
+    <div class="wfx-hero__img">{%- render 'wfx-pic', image: section.settings.image, mobile: section.settings.mobile, eager: true -%}</div>
+  {%- endif -%}
+  <div class="wfx-wrap wfx-hero__copy">
+    <h1 class="wfx-d1">{{ section.settings.heading | default: page.title | escape }}</h1>
+    {%- if section.settings.text != blank -%}<div class="wfx-lead">{{ section.settings.text }}</div>{%- endif -%}
+    {%- if section.settings.button != blank -%}<a class="wfx-btn{% if section.settings.image == blank %} wfx-btn--ink{% endif %}" href="{{ section.settings.link }}">{{ section.settings.button | escape }}</a>{%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Page opening",
+  "tag": "section",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Photo", "info": "Without a photo the page opens on honey." },
+    { "type": "image_picker", "id": "mobile", "label": "Phone photo" },
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "text", "id": "button", "label": "Button label" },
+    { "type": "url", "id": "link", "label": "Button link" }
+  ],
+  "presets": [{ "name": "Page opening" }]
+}
+{% endschema %}

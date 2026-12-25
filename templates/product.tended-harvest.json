@@ -1,12 +1,3 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
     "main": {
@@ -115,7 +106,7 @@
       ],
       "settings": {
         "enable_sticky_info": true,
-        "color_scheme": "scheme-2",
+        "color_scheme": "scheme-1",
         "media_size": "medium",
         "constrain_to_viewport": true,
         "media_fit": "contain",
@@ -125,26 +116,111 @@
         "image_zoom": "lightbox",
         "hide_variants": false,
         "enable_video_looping": false,
-        "padding_top": 36,
-        "padding_bottom": 44
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "wfx_stage": true,
+        "wfx_photos": false
       }
     },
-    "wf_story_panel_z7KtCr": {
-      "type": "wf-story-panel",
-      "name": "Why This Honey",
+    "taste": {
+      "type": "wfx-notes",
+      "blocks": {
+        "note_1": {
+          "type": "note",
+          "settings": {
+            "title": "Flavour",
+            "text": "<p>Delicate floral sweetness with a subtle tangy-saline finish.</p>"
+          }
+        },
+        "note_2": {
+          "type": "note",
+          "settings": {
+            "title": "Texture",
+            "text": "<p>Silky, fluid and naturally runny.</p>"
+          }
+        },
+        "note_3": {
+          "type": "note",
+          "settings": {
+            "title": "Aroma",
+            "text": "<p>Fresh blossom layered with soft, earthy warmth.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "note_1",
+        "note_2",
+        "note_3"
+      ],
       "settings": {
-        "layout": "split",
+        "heading": "A quieter expression of the mangroves",
+        "tone": "honey"
+      }
+    },
+    "story": {
+      "type": "wfx-split",
+      "settings": {
         "image": "shopify://shop_images/tended_harvest_page.webp",
-        "image_position": "image-first",
-        "mobile_order": "image-first",
-        "eyebrow": "THE STORY",
+        "layout": "flip",
         "heading": "Where wild nature meets thoughtful stewardship.",
-        "text": "<p>Tended Harvest begins along the edge of the Sundarbans mangrove landscape, where managed hives allow bees to forage across the surrounding flora. The result is a lighter, floral expression shaped by place, season and careful tending.</p><p></p>",
-        "stat_value": "",
-        "stat_label": "",
-        "button_label": "",
-        "button_link": "",
-        "color_scheme": "scheme-4"
+        "text": "<p>Tended Harvest begins along the edge of the Sundarbans mangrove landscape, where managed hives allow bees to forage across the surrounding flora. The result is a lighter, floral expression shaped by place, season and careful tending.</p>",
+        "button": "How we source",
+        "link": "/pages/how-we-source",
+        "tone": "salt"
+      }
+    },
+    "journey": {
+      "type": "wfx-thread",
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "title": "Forage",
+            "text": "<p>Bees move freely through the surrounding mangrove flora, following the rhythm of the season.</p>"
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Tend",
+            "text": "<p>Local beekeepers care for managed hives positioned along the forest edge.</p>",
+            "image": "shopify://shop_images/tended_harvest_page.webp"
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "Harvest",
+            "text": "<p>Honey is gathered from the tended hives with a focus on preserving the character of the harvest.</p>"
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "title": "Pack",
+            "text": "<p>Each jar is carefully packed by rural women’s groups in West Bengal.</p>",
+            "image": "shopify://shop_images/our_story_people_and_process.webp"
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
+      ],
+      "settings": {
+        "heading": "Wild forage. Tended hives."
+      }
+    },
+    "other": {
+      "type": "wfx-shelf",
+      "settings": {
+        "collection": "honey",
+        "heading": "The other harvest",
+        "columns": 2,
+        "skip_current": true,
+        "tone": "honey"
       }
     },
     "disclosures": {
@@ -158,265 +234,14 @@
         "padding_top": 36,
         "padding_bottom": 0
       }
-    },
-    "related-products": {
-      "type": "related-products",
-      "disabled": true,
-      "settings": {
-        "heading": "You may also like",
-        "heading_size": "h2",
-        "products_to_show": 4,
-        "columns_desktop": 4,
-        "columns_mobile": "2",
-        "color_scheme": "scheme-1",
-        "image_ratio": "square",
-        "image_shape": "default",
-        "show_secondary_image": false,
-        "show_vendor": false,
-        "show_rating": false,
-        "padding_top": 36,
-        "padding_bottom": 68
-      }
-    },
-    "multicolumn_HnHyfY": {
-      "type": "multicolumn",
-      "blocks": {
-        "column_8TV98k": {
-          "type": "column",
-          "settings": {
-            "title": "<strong>FLAVOUR</strong>",
-            "text": "<p>Delicate floral sweetness with a subtle tangy-saline finish.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_3F7Q7d": {
-          "type": "column",
-          "settings": {
-            "title": "<strong>TEXTURE</strong>",
-            "text": "<p>Silky, fluid and naturally runny.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_RigDf7": {
-          "type": "column",
-          "settings": {
-            "title": "AROMA",
-            "text": "<p>Fresh blossom layered with soft, earthy warmth.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "column_8TV98k",
-        "column_3F7Q7d",
-        "column_RigDf7"
-      ],
-      "name": "t:sections.multicolumn.presets.name",
-      "settings": {
-        "title": "<strong>A quieter expression of the mangroves</strong>",
-        "heading_size": "h1",
-        "image_width": "full",
-        "image_ratio": "adapt",
-        "button_label": "",
-        "button_link": "",
-        "columns_desktop": 3,
-        "column_alignment": "left",
-        "background_style": "primary",
-        "color_scheme": "scheme-1",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
-    "wf_process_yqtMn6": {
-      "type": "wf-process",
-      "blocks": {
-        "step_Fcy8fU": {
-          "type": "step",
-          "settings": {
-            "title": "Forage",
-            "text": "<p>Bees move freely through the surrounding mangrove flora, following the rhythm of the season.</p>"
-          }
-        },
-        "step_3kt86r": {
-          "type": "step",
-          "settings": {
-            "title": "Tend",
-            "text": "<p>Local beekeepers care for managed hives positioned along the forest edge.</p><h3></h3>"
-          }
-        },
-        "step_ci3VGH": {
-          "type": "step",
-          "settings": {
-            "title": "Harvest",
-            "text": "<p>Honey is gathered from the tended hives with a focus on preserving the character of the harvest.</p><h3></h3>"
-          }
-        },
-        "step_jALKeW": {
-          "type": "step",
-          "settings": {
-            "title": "Pack",
-            "text": "<p>Each jar is carefully packed by rural women’s groups in West Bengal.</p><p></p>"
-          }
-        }
-      },
-      "block_order": [
-        "step_Fcy8fU",
-        "step_3kt86r",
-        "step_ci3VGH",
-        "step_jALKeW"
-      ],
-      "name": "Wildfolk process",
-      "settings": {
-        "eyebrow": "THE HARVEST",
-        "heading": "Wild forage. Tended hives.",
-        "color_scheme": "scheme-3"
-      }
-    },
-    "multicolumn_7eJWLg": {
-      "type": "multicolumn",
-      "blocks": {
-        "column_xY9CYV": {
-          "type": "column",
-          "settings": {
-            "title": "<strong>MANGROVE ORIGIN</strong>",
-            "text": "<p>Rooted in the Sundarbans landscape of West Bengal.</p><p></p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_H4J3w7": {
-          "type": "column",
-          "settings": {
-            "title": "<strong>TENDED HIVES</strong>",
-            "text": "<p>Managed hives cared for by local beekeepers along the forest edge.</p><p></p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_gAT6NE": {
-          "type": "column",
-          "settings": {
-            "title": "<strong>LIGHTER CHARACTER</strong>",
-            "text": "<p>A floral, smooth profile with a gentle tangy-saline finish.</p><p></p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_CNXphX": {
-          "type": "column",
-          "settings": {
-            "title": "<strong>PACKED WITH CARE</strong>",
-            "text": "<p>Hand-packed by rural women’s groups in West Bengal.</p><h3></h3>",
-            "link_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "column_xY9CYV",
-        "column_H4J3w7",
-        "column_gAT6NE",
-        "column_CNXphX"
-      ],
-      "name": "t:sections.multicolumn.presets.name",
-      "settings": {
-        "title": "<strong>What makes this harvest distinct</strong>",
-        "heading_size": "h1",
-        "image_width": "full",
-        "image_ratio": "adapt",
-        "button_label": "",
-        "button_link": "",
-        "columns_desktop": 4,
-        "column_alignment": "left",
-        "background_style": "primary",
-        "color_scheme": "scheme-6",
-        "columns_mobile": "2",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
-    "featured_product_wEmmBd": {
-      "type": "featured-product",
-      "blocks": {
-        "text_wYyWHE": {
-          "type": "text",
-          "settings": {
-            "text": "<strong>THE OTHER HARVEST</strong>",
-            "text_style": "uppercase"
-          }
-        },
-        "title_nWGQ7A": {
-          "type": "title",
-          "settings": {
-            "heading_size": "h1"
-          }
-        },
-        "text_TNeP9D": {
-          "type": "text",
-          "settings": {
-            "text": "For those drawn to something deeper — bold, smoky-sweet and rooted in the wild-comb traditions of the Sundarbans.",
-            "text_style": "body"
-          }
-        },
-        "price_BbQbLi": {
-          "type": "price",
-          "settings": {}
-        },
-        "buy_buttons_k7gHeK": {
-          "type": "buy_buttons",
-          "settings": {
-            "show_dynamic_checkout": false,
-            "show_gift_card_recipient": true
-          }
-        },
-        "share_FNBXhz": {
-          "type": "share",
-          "disabled": true,
-          "settings": {
-            "share_label": "Share"
-          }
-        }
-      },
-      "block_order": [
-        "text_wYyWHE",
-        "title_nWGQ7A",
-        "text_TNeP9D",
-        "price_BbQbLi",
-        "buy_buttons_k7gHeK",
-        "share_FNBXhz"
-      ],
-      "name": "t:sections.featured-product.presets.name",
-      "settings": {
-        "product": "mangrove-honey-wildcrafted",
-        "view_details_label": "EXPLORE WILDCRAFTED",
-        "color_scheme": "scheme-2",
-        "secondary_background": false,
-        "media_size": "medium",
-        "constrain_to_viewport": true,
-        "media_fit": "contain",
-        "media_position": "left",
-        "image_zoom": "lightbox",
-        "hide_variants": false,
-        "enable_video_looping": false,
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
     }
   },
   "order": [
     "main",
-    "wf_story_panel_z7KtCr",
-    "disclosures",
-    "related-products",
-    "multicolumn_HnHyfY",
-    "wf_process_yqtMn6",
-    "multicolumn_7eJWLg",
-    "featured_product_wEmmBd"
+    "taste",
+    "story",
+    "journey",
+    "other",
+    "disclosures"
   ]
 }

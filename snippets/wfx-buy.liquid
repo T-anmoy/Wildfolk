@@ -1,0 +1,15 @@
+{%- comment -%} One-tap Add to cart that opens the cart drawer (Craft product-form). {%- endcomment -%}
+{%- liquid
+  assign variant = product.selected_or_first_available_variant
+  assign fid = 'wfx-buy-' | append: section_id | append: '-' | append: product.id
+-%}
+<product-form class="wfx-buy" data-section-id="{{ section_id }}">
+  <div class="product-form__error-message-wrapper" role="alert" hidden><span class="product-form__error-message"></span></div>
+  {%- form 'product', product, id: fid, class: 'form', novalidate: 'novalidate', data-type: 'add-to-cart-form' -%}
+    <input type="hidden" name="id" value="{{ variant.id }}" class="product-variant-id"{% unless variant.available %} disabled{% endunless %}>
+    <button type="submit" name="add" class="wfx-btn"{% unless variant.available %} disabled{% endunless %}>
+      <span>{% if variant.available %}{{ 'products.product.add_to_cart' | t }}{% else %}{{ 'products.product.sold_out' | t }}{% endif %}</span>
+      {%- render 'loading-spinner' -%}
+    </button>
+  {%- endform -%}
+</product-form>

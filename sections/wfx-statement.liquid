@@ -1,0 +1,41 @@
+<section class="wfx wfx-statement{% if section.settings.tone != 'salt' %} wfx--{{ section.settings.tone }}{% endif %}">
+  <div class="wfx-wrap wfx-pad">
+    {%- if section.settings.show_bengali -%}<span class="wfx-bn" lang="bn" data-in><span aria-hidden="true">সুন্দরবন</span></span>{%- endif -%}
+    <div class="wfx-statement__grid">
+      <h2 class="wfx-d2" data-words>{{ section.settings.heading | escape }}</h2>
+      <div class="wfx-statement__copy">
+        {%- if section.settings.text != blank -%}<div class="wfx-lead" data-in>{{ section.settings.text }}</div>{%- endif -%}
+        {%- if section.blocks.size > 0 -%}
+          <dl class="wfx-label" data-in>
+            {%- for block in section.blocks -%}
+              <div {{ block.shopify_attributes }}><dt>{{ block.settings.name | escape }}</dt><dd>{{ block.settings.value | escape }}</dd></div>
+            {%- endfor -%}
+          </dl>
+        {%- endif -%}
+        {%- if section.settings.button != blank -%}<a class="wfx-btn wfx-btn--ink" href="{{ section.settings.link }}">{{ section.settings.button | escape }}</a>{%- endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Statement and label",
+  "tag": "section",
+  "settings": [
+    { "type": "checkbox", "id": "show_bengali", "label": "Show সুন্দরবন (Sundarban) in Bengali", "default": true },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Food should have a name, a place and a story." },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "text", "id": "button", "label": "Button label" },
+    { "type": "url", "id": "link", "label": "Button link" },
+    { "type": "select", "id": "tone", "label": "Ground", "default": "salt", "options": [{ "value": "salt", "label": "Salt" }, { "value": "silt", "label": "Silt" }, { "value": "honey", "label": "Honey" }, { "value": "deep", "label": "Deep forest" }] }
+  ],
+  "blocks": [
+    { "type": "row", "name": "Label row", "settings": [
+      { "type": "text", "id": "name", "label": "Name", "default": "Place" },
+      { "type": "text", "id": "value", "label": "Value", "default": "Sundarbans, West Bengal" }
+    ] }
+  ],
+  "presets": [{ "name": "Statement and label", "blocks": [{ "type": "row" }] }]
+}
+{% endschema %}

@@ -1,113 +1,94 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
     "hero": {
-      "type": "wf-hero",
+      "type": "wfx-page-hero",
       "settings": {
-        "priority_load": true,
-        "eyebrow": "Our Story",
+        "image": "shopify://shop_images/our_story_hero.webp",
+        "mobile": "shopify://shop_images/our_story_origin_mob.webp",
         "heading": "Honey is the product. The world around it is the story.",
-        "text": "<p>Wildfolk begins with a simple belief: food becomes more meaningful when you know where it comes from.</p><p>The land. The season. The people. The harvest. The jar on your table.</p><p>We bring those pieces closer together — so origin stays visible, the journey stays understandable, and the product can speak for itself.</p>",
-        "button_label": "",
-        "button_link": "",
-        "button_label_secondary": "",
-        "button_link_secondary": "",
-        "color_scheme": "scheme-3"
+        "text": "<p>Wildfolk begins with a simple belief: food becomes more meaningful when you know where it comes from.</p>"
       }
     },
     "origin": {
-      "type": "wf-origin",
+      "type": "wfx-statement",
       "settings": {
-        "image": "shopify://shop_images/our_story_hero.webp",
-        "image_mobile": "shopify://shop_images/our_story_origin_mob.webp",
-        "eyebrow": "THE SUNDARBANS",
+        "show_bengali": true,
         "heading": "Every place leaves something behind.",
-        "text": "<p>Wildfolk’s first harvests begin in the Sundarbans — a landscape shaped by mangrove forests, tidal waters and generations of local knowledge.</p><p>Place is not background information to us. It shapes the character of the harvest, the people involved and the story carried forward in every jar.</p>",
-        "origin_name": "Sundarbans Mangrove Landscape",
-        "location_label": "West Bengal, India",
-        "color_scheme": ""
+        "text": "<p>Wildfolk’s first harvests begin in the Sundarbans, a landscape shaped by mangrove forests, tidal waters and generations of local knowledge.</p><p>Place is not background information to us. It shapes the character of the harvest, the people involved and the story carried forward in every jar.</p>",
+        "tone": "salt"
       }
     },
     "people": {
-      "type": "wf-story-panel",
+      "type": "wfx-split",
       "settings": {
-        "layout": "split",
         "image": "shopify://shop_images/our_story_people_and_process.webp",
-        "image_position": "image-first",
-        "mobile_order": "image-first",
-        "eyebrow": "People & Process",
+        "layout": "left",
         "heading": "There are hands behind every bottle.",
-        "text": "<p>Food has a human side.</p><p>Tended Harvest is shaped by managed hives along the forest edge, while Wildcrafted follows the traditional knowledge involved in gathering honey from wild combs deeper within the mangrove landscape.</p><p>After harvest, each jar is carefully packed by rural women’s groups in West Bengal.</p><p>Different paths. One responsibility: keep the journey clear and the people behind it visible.</p>",
-        "stat_value": "",
-        "stat_label": "",
-        "button_label": "",
-        "button_link": "",
-        "color_scheme": "scheme-2"
+        "text": "<p>Tended Harvest is shaped by managed hives along the forest edge, while Wildcrafted follows the traditional knowledge involved in gathering honey from wild combs deeper within the mangrove landscape.</p><p>After harvest, each jar is carefully packed by rural women’s groups in West Bengal.</p><p>Different paths. One responsibility: keep the journey clear and the people behind it visible.</p>",
+        "tone": "deep"
       }
     },
     "values": {
-      "type": "wf-story-panel",
-      "settings": {
-        "layout": "split",
-        "image": "shopify://shop_images/our_story_values.webp",
-        "image_position": "image-last",
-        "mobile_order": "image-first",
-        "eyebrow": "Values",
-        "heading": "Keep it close to what matters.",
-        "text": "<p><strong>Respect the ingredient.</strong><br/>Let the honey remain the focus.</p><p><strong>Let place matter.</strong><br/>Where something begins is part of what makes it interesting.</p><p><strong>Clarity over clutter.</strong><br/>Important details should be easy to find and easy to understand.</p><p><strong>Keep the story honest.</strong><br/>No inflated claims. No borrowed credibility. Only what we can explain and stand behind.</p>",
-        "stat_value": "",
-        "stat_label": "",
-        "button_label": "",
-        "button_link": "",
-        "color_scheme": "scheme-6"
-      }
-    },
-    "philosophy": {
-      "type": "wf-story-panel",
-      "settings": {
-        "layout": "split",
-        "image_position": "image-first",
-        "mobile_order": "image-first",
-        "eyebrow": "PRODUCT PHILOSOPHY",
-        "heading": "Make the honey the hero.",
-        "text": "<p>The product should never have to compete with the brand around it.</p><p>We keep the presentation quiet, the information clear and the origin visible — so when you reach the jar, the honey itself gets the attention.</p>",
-        "stat_value": "",
-        "stat_label": "",
-        "button_label": "",
-        "button_link": "",
-        "color_scheme": "scheme-1"
-      }
-    },
-    "cta": {
-      "type": "wf-final-cta",
+      "type": "wfx-notes",
       "blocks": {
-        "newsletter": {
-          "type": "newsletter",
-          "disabled": true,
+        "note_1": {
+          "type": "note",
           "settings": {
-            "heading": "Notes from the world around the hive.",
-            "text": ""
+            "title": "Respect the ingredient.",
+            "text": "<p>Let the honey remain the focus.</p>"
+          }
+        },
+        "note_2": {
+          "type": "note",
+          "settings": {
+            "title": "Let place matter.",
+            "text": "<p>Where something begins is part of what makes it interesting.</p>"
+          }
+        },
+        "note_3": {
+          "type": "note",
+          "settings": {
+            "title": "Clarity over clutter.",
+            "text": "<p>Important details should be easy to find and easy to understand.</p>"
+          }
+        },
+        "note_4": {
+          "type": "note",
+          "settings": {
+            "title": "Keep the story honest.",
+            "text": "<p>No inflated claims. No borrowed credibility. Only what we can explain and stand behind.</p>"
           }
         }
       },
       "block_order": [
-        "newsletter"
+        "note_1",
+        "note_2",
+        "note_3",
+        "note_4"
       ],
       "settings": {
-        "eyebrow": "THE JOURNEY CONTINUES",
+        "heading": "Keep it close to what matters.",
+        "tone": "salt"
+      }
+    },
+    "founder": {
+      "type": "wfx-split",
+      "settings": {
+        "layout": "wide",
+        "heading": "Wildfolk began with a belief that origin should never be edited out.",
+        "text": "<p>We are building Wildfolk to keep food closer to the land, the season and the people behind it, preserving not only where it comes from, but why that place matters.</p>",
+        "tone": "honey"
+      }
+    },
+    "close": {
+      "type": "wfx-close",
+      "settings": {
         "heading": "Meet the honey. Follow the story.",
-        "text": "<p>Two mangrove harvests. Two different expressions of the same remarkable landscape.</p><p></p>",
-        "button_label": "SHOP THE HARVESTS",
-        "button_link": "shopify://collections/honey",
-        "color_scheme": "scheme-3"
+        "text": "<p>Two mangrove harvests. Two different expressions of the same remarkable landscape.</p>",
+        "button": "Shop the harvests",
+        "link": "shopify://collections/honey",
+        "jars": true,
+        "tone": "deep"
       }
     }
   },
@@ -116,7 +97,7 @@
     "origin",
     "people",
     "values",
-    "philosophy",
-    "cta"
+    "founder",
+    "close"
   ]
 }

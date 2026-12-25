@@ -1,287 +1,66 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
-    "intro": {
-      "type": "rich-text",
-      "blocks": {
-        "caption_ENnzhY": {
-          "type": "caption",
-          "settings": {
-            "caption": "GET IN TOUCH",
-            "text_style": "caption-with-letter-spacing",
-            "text_size": "medium"
-          }
-        },
-        "heading_NPGgGk": {
-          "type": "heading",
-          "settings": {
-            "heading": "<strong>Talk to Wildfolk.</strong>",
-            "heading_size": "h1"
-          }
-        },
-        "text": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Questions about an order, a harvest, gifting or working with us? Choose the easiest way to reach us below.</p><p></p>"
-          }
-        }
-      },
-      "block_order": [
-        "caption_ENnzhY",
-        "heading_NPGgGk",
-        "text"
-      ],
+    "hero": {
+      "type": "wfx-page-hero",
       "settings": {
-        "desktop_content_position": "left",
-        "content_alignment": "left",
-        "color_scheme": "scheme-4",
-        "full_width": true,
-        "padding_top": 48,
-        "padding_bottom": 48
+        "heading": "Talk to Wildfolk.",
+        "text": "<p>Questions about an order, a harvest, gifting or working with us? Choose the easiest way to reach us.</p>"
       }
     },
-    "multicolumn_HQMkhK": {
-      "type": "multicolumn",
+    "ways": {
+      "type": "wfx-notes",
       "blocks": {
-        "column_VrjBgc": {
-          "type": "column",
+        "note_1": {
+          "type": "note",
           "settings": {
-            "title": "<strong>PRODUCT & SOURCING</strong>",
-            "text": "<p>Questions about a harvest, its origin, sourcing method or product details.</p><h3></h3>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_RYy9HR": {
-          "type": "column",
-          "settings": {
-            "title": "<strong>ORDERS & DELIVERY</strong>",
-            "text": "<p>Help with an existing order, delivery or a product that arrived damaged.</p><h3></h3>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_RV99NL": {
-          "type": "column",
-          "settings": {
-            "title": "<strong>GIFTING & BULK</strong>",
-            "text": "<p>Bulk requirements, corporate gifting and festive gifting enquiries.</p><h3></h3>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_XgHwEU": {
-          "type": "column",
-          "settings": {
-            "title": "<strong>PARTNERSHIPS & PRESS</strong>",
-            "text": "<p>Editorial, partnerships, collaborations and brand enquiries.</p><p></p><h3></h3>",
-            "link_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "column_VrjBgc",
-        "column_RYy9HR",
-        "column_RV99NL",
-        "column_XgHwEU"
-      ],
-      "name": "t:sections.multicolumn.presets.name",
-      "settings": {
-        "title": "<strong>How can we help?</strong>",
-        "heading_size": "h1",
-        "image_width": "full",
-        "image_ratio": "adapt",
-        "button_label": "",
-        "button_link": "",
-        "columns_desktop": 4,
-        "column_alignment": "left",
-        "background_style": "primary",
-        "color_scheme": "",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
-    "main": {
-      "type": "main-page",
-      "disabled": true,
-      "settings": {
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
-    "categories": {
-      "type": "multicolumn",
-      "blocks": {
-        "col1": {
-          "type": "column",
-          "settings": {
-            "title": "<strong>WhatsApp</strong>",
+            "title": "WhatsApp",
             "text": "<p>Best for quick order, delivery and product questions.</p><p>+91 99323 53593</p>",
-            "link_label": "MESSAGE ON WHATSAPP",
+            "link_label": "Message on WhatsApp",
             "link": "https://web.whatsapp.com/send?phone=919932353593&text=Hi%20Wildfolk%2C%20I%27d%20like%20to%20ask%20a%20question."
           }
         },
-        "col2": {
-          "type": "column",
+        "note_2": {
+          "type": "note",
           "settings": {
-            "title": "<strong>EMAIL</strong>",
-            "text": "<p>For sourcing questions, gifting, partnerships and detailed enquiries.</p><p></p>",
-            "link_label": "EMAIL WILDFOLK",
+            "title": "Email",
+            "text": "<p>For sourcing questions, gifting, partnerships and detailed enquiries.</p>",
+            "link_label": "Email Wildfolk",
             "link": "mailto:official.wildfolk@gmail.com?subject=Wildfolk%20Enquiry"
           }
         },
-        "col3": {
-          "type": "column",
+        "note_3": {
+          "type": "note",
           "settings": {
-            "title": "<strong>BUSINESS ADDRESS</strong>",
-            "text": "<p>Nila, Chandkuri<br/>West Medinipur, West Bengal 721467<br/>India</p><p></p>",
-            "link_label": "OPEN IN MAPS",
+            "title": "Address",
+            "text": "<p>Nila, Chandkuri<br/>West Medinipur, West Bengal 721467<br/>India</p>",
+            "link_label": "Open in Maps",
             "link": "https://www.google.com/maps/search/?api=1&query=Nila%2C%20Chandkuri%2C%20West%20Medinipur%2C%20West%20Bengal%20721467%2C%20India"
           }
         }
       },
       "block_order": [
-        "col1",
-        "col2",
-        "col3"
+        "note_1",
+        "note_2",
+        "note_3"
       ],
       "settings": {
-        "title": "<strong>Choose how to reach us.</strong>",
-        "heading_size": "h1",
-        "image_width": "full",
-        "image_ratio": "adapt",
-        "button_label": "",
-        "button_link": "",
-        "columns_desktop": 3,
-        "column_alignment": "left",
-        "background_style": "none",
-        "color_scheme": "scheme-2",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 24,
-        "padding_bottom": 48
-      }
-    },
-    "rich_text_V79cK6": {
-      "type": "rich-text",
-      "blocks": {
-        "caption_Ehk6Th": {
-          "type": "caption",
-          "settings": {
-            "caption": "CONTACT FORM",
-            "text_style": "caption-with-letter-spacing",
-            "text_size": "medium"
-          }
-        },
-        "heading_D8Y3Vw": {
-          "type": "heading",
-          "settings": {
-            "heading": "<strong>Need something more specific?</strong>",
-            "heading_size": "h1"
-          }
-        },
-        "text_yx7g7N": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Tell us what you need below. If your message is about an existing order, include your order number.</p><p></p>"
-          }
-        }
-      },
-      "block_order": [
-        "caption_Ehk6Th",
-        "heading_D8Y3Vw",
-        "text_yx7g7N"
-      ],
-      "settings": {
-        "desktop_content_position": "left",
-        "content_alignment": "left",
-        "color_scheme": "scheme-2",
-        "full_width": true,
-        "padding_top": 48,
-        "padding_bottom": 20
+        "tone": "salt"
       }
     },
     "form": {
       "type": "contact-form",
       "settings": {
-        "heading": "<strong>SEND A NOTE</strong>",
+        "heading": "Send a note",
         "heading_size": "h2",
-        "color_scheme": "scheme-2",
-        "padding_top": 16,
-        "padding_bottom": 68
-      }
-    },
-    "rich_text_HGfnCK": {
-      "type": "rich-text",
-      "blocks": {
-        "caption_C9Edaq": {
-          "type": "caption",
-          "settings": {
-            "caption": "NAMED-ORIGIN, ALWAYS",
-            "text_style": "caption-with-letter-spacing",
-            "text_size": "medium"
-          }
-        },
-        "heading_YEdFBg": {
-          "type": "heading",
-          "settings": {
-            "heading": "<strong>Curious about your jar ? Ask us.</strong>",
-            "heading_size": "h1"
-          }
-        },
-        "text_C4hQqe": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Every Wildfolk harvest begins with a place, a season and the people who bring it forward.</p><p>If you want to know more about your batch, its origin or the harvest behind it, get in touch.</p><p></p>"
-          }
-        },
-        "button_BfQfkF": {
-          "type": "button",
-          "settings": {
-            "button_label": "",
-            "button_link": "",
-            "button_style_secondary": false,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
-          }
-        }
-      },
-      "block_order": [
-        "caption_C9Edaq",
-        "heading_YEdFBg",
-        "text_C4hQqe",
-        "button_BfQfkF"
-      ],
-      "name": "t:sections.rich-text.presets.name",
-      "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
         "color_scheme": "scheme-6",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 52
+        "padding_top": 88,
+        "padding_bottom": 96
       }
     }
   },
   "order": [
-    "intro",
-    "multicolumn_HQMkhK",
-    "main",
-    "categories",
-    "rich_text_V79cK6",
-    "form",
-    "rich_text_HGfnCK"
+    "hero",
+    "ways",
+    "form"
   ]
 }

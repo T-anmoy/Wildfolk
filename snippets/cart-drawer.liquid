@@ -137,7 +137,9 @@
                           {% if item.image %}
                             {% comment %} Leave empty space due to a:empty CSS display: none rule {% endcomment %}
                             <a href="{{ item.url }}" class="cart-item__link" tabindex="-1" aria-hidden="true"> </a>
-                            <img
+                            {%- capture wfx_thumb -%}{%- render 'wfx-thumb', product: item.product -%}{%- endcapture -%}
+{%- if wfx_thumb != blank -%}{{ wfx_thumb }}{%- else -%}
+<img
                               class="cart-item__image"
                               src="{{ item.image | image_url: width: 300 }}"
                               alt="{{ item.image.alt | escape }}"
@@ -145,6 +147,7 @@
                               width="150"
                               height="{{ 150 | divided_by: item.image.aspect_ratio | ceil }}"
                             >
+{%- endif -%}
                           {% endif %}
                         </td>
 

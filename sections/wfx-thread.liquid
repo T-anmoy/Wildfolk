@@ -1,0 +1,38 @@
+<section class="wfx wfx-thread">
+  <svg class="wfx-thread__svg" aria-hidden="true" focusable="false"></svg>
+  <div class="wfx-wrap">
+    <h2 class="wfx-d2 wfx-thread__head" data-words>{{ section.settings.heading | escape }}</h2>
+    <ol class="wfx-thread__steps">
+      {%- for block in section.blocks -%}
+        <li class="wfx-step{% if block.settings.image == blank %} wfx-step--text{% endif %}" {{ block.shopify_attributes }}>
+          {%- if block.settings.image != blank -%}
+            <div class="wfx-step__media" data-frame>{%- render 'wfx-pic', image: block.settings.image, sizes: '(min-width: 750px) 42vw, 84vw' -%}</div>
+          {%- endif -%}
+          <div class="wfx-step__copy">
+            <h3 class="wfx-d2" data-words>{{ block.settings.title | escape }}</h3>
+            <div class="wfx-lead" data-in>{{ block.settings.text }}</div>
+          </div>
+        </li>
+      {%- endfor -%}
+    </ol>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Honey thread journey",
+  "tag": "section",
+  "settings": [
+    { "type": "paragraph", "content": "A thread of honey pours past every step as the visitor scrolls. Place a Honey-ground section after it and the thread lands there." },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Follow the honey from bloom to jar." }
+  ],
+  "blocks": [
+    { "type": "step", "name": "Step", "settings": [
+      { "type": "text", "id": "title", "label": "Title", "default": "Forage" },
+      { "type": "richtext", "id": "text", "label": "Text" },
+      { "type": "image_picker", "id": "image", "label": "Photo (optional)" }
+    ] }
+  ],
+  "presets": [{ "name": "Honey thread journey", "blocks": [{ "type": "step" }, { "type": "step" }] }]
+}
+{% endschema %}

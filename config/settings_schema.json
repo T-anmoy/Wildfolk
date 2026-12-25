@@ -1470,6 +1470,25 @@
     ]
   },
   {
+    "name": "Wildfolk brand",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "wfx_type",
+        "label": "Use the Wildfolk typefaces and page styling",
+        "info": "Gloock for headings, Anek Latin for text. Off: the fonts chosen under Typography.",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "wfx_jar_images",
+        "label": "Use the 3D jar for honey",
+        "info": "Shows the Wildfolk jar in lists and the cart. Turn off once real jar photos are uploaded to the products.",
+        "default": true
+      }
+    ]
+  },
+  {
     "name": "Wildfolk commerce",
     "settings": [
       {

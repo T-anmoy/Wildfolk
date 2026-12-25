@@ -1,35 +1,7 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "name": "t:sections.footer.name",
   "type": "footer",
   "sections": {
-    "17913245046b012318": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_c39cc70_ikNbra": {
-          "type": "ai_gen_block_c39cc70",
-          "settings": {
-            "desktop_width_percent": 100,
-            "spacing": 20,
-            "mark_size": 36,
-            "accent_color": "#b87824"
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_c39cc70_ikNbra"
-      ],
-      "settings": {}
-    },
     "newsletter": {
       "type": "newsletter",
       "blocks": {
@@ -58,66 +30,47 @@
         "padding_bottom": 44
       }
     },
-    "footer": {
-      "type": "footer",
+    "foot": {
+      "type": "wfx-footer",
       "blocks": {
-        "image_6cpXec": {
-          "type": "image",
+        "menu_1": {
+          "type": "menu",
           "settings": {
-            "image": "shopify://shop_images/WILDFOLKWHITELOGO.svg",
-            "image_width": 380,
-            "alignment": "center"
-          }
-        },
-        "link_list_6XWqQ7": {
-          "type": "link_list",
-          "settings": {
-            "heading": "SHOP",
+            "heading": "Shop",
             "menu": "footer"
           }
         },
-        "link_list_ceq44D": {
-          "type": "link_list",
+        "menu_2": {
+          "type": "menu",
           "settings": {
-            "heading": "DISCOVER",
+            "heading": "Discover",
             "menu": "footer-discover"
           }
         },
-        "link_list_XGhWp3": {
-          "type": "link_list",
+        "menu_3": {
+          "type": "menu",
           "settings": {
-            "heading": "HELP",
+            "heading": "Help",
             "menu": "footer-help"
           }
         }
       },
       "block_order": [
-        "image_6cpXec",
-        "link_list_6XWqQ7",
-        "link_list_ceq44D",
-        "link_list_XGhWp3"
+        "menu_1",
+        "menu_2",
+        "menu_3"
       ],
       "settings": {
-        "wf_footer_logo_width": 320,
-        "wf_footer_logo_mobile_width": 240,
-        "color_scheme": "scheme-5",
-        "newsletter_enable": false,
-        "newsletter_heading": "",
-        "enable_follow_on_shop": true,
-        "show_social": true,
-        "enable_country_selector": true,
-        "enable_language_selector": true,
-        "payment_enable": true,
-        "show_policy": true,
-        "margin_top": 0,
-        "padding_top": 0,
-        "padding_bottom": 36
+        "heading": "Honey, closer to its story.",
+        "show_clock": true,
+        "contact": "<p><a href=\"mailto:official.wildfolk@gmail.com\">official.wildfolk@gmail.com</a><br/><a href=\"tel:+919932353593\">+91 99323 53593</a><br/>Nila, Chandkuri, West Medinipur 721467</p>",
+        "show_policies": true,
+        "show_payment": true
       }
     }
   },
   "order": [
-    "17913245046b012318",
     "newsletter",
-    "footer"
+    "foot"
   ]
 }
